@@ -85,29 +85,42 @@
     <div class="container">
       <div class="row">
         <div class="col-lg-12 text-center">
-          <h2 class="section-heading text-uppercase">LEGO Mapping</h2>
-          <h3 class="section-subheading text-muted">LET THERE BE MAPS.</h3>
+          <h2 class="section-heading text-uppercase">LEGO Maps</h2>
+          <h3 class="section-subheading text-muted">THE WONDER OF CREATION, MAPPED IN LEGO.</h3>
+        </div>
+        <div class="col-lg-8 mx-auto">
+          <div class="team-member" id="lego-intro">
+            <img alt="Overview of the LEGO Maps exhibition booth" class="img-fluid round-corner-large" height="810"
+              src="assets/lego_maps_booth.jpg"
+              style="width: 100%; height: auto; border-radius: 20px; display: block; margin-bottom: 16px"
+              width="2000" />
+            <p class="text-muted">
+              Since early 2024, I have explored LEGO as a cartographic medium, creating GIS-based topographic and
+              thematic maps through physical builds and digital graphics. The project has been exhibited over 20 times,
+              featured by <a href="https://www.esri.com/about/newsroom/arcuser/designing-lego-maps-brick-by-brick"
+                target="_blank">Esri <i>ArcUser</i></a> and <a
+                href="https://geography.wisc.edu/madgeognews/2026/09/23/lego-maps-bring-geography-to-children-and-communities/"
+                target="_blank">UW–Madison Geography</a>, and collected by institutions including the Library of
+              Congress and
+              the American Geographical Society Library.
+              <a href="assets/LEGOMaps_AtlasGuo.pdf" download>Download the document</a> for the full exhibition record
+              and photo gallery.
+            </p>
+          </div>
           <div class="skills col-lg-12 text-center">
             <div class="portfolio-search">
-              <input aria-label="Search lego maps" id="lego-search" placeholder="Search for LEGOs..." type="text" />
+              <input aria-label="Search lego maps" id="lego-search" placeholder="Search for LEGO maps..." type="text" />
               <button aria-label="Clear search" class="search-clear" id="lego-search-clear" type="button">X</button>
             </div>
           </div>
           <br>
-        </div>
-        <div class="col-lg-8 mx-auto">
-          <div class="team-member" id="lego-intro">
-            <p class="text-muted">
-              This page displays my LEGO-style maps since early 2024, spanning both physically built and
-              virtually rendered work and gradually evolving
-              from topographic to thematic maps, presented in <b>chronological</b> order of finish time.
-            </p>
-          </div>
           <div class="skills col-lg-12 text-center">
             <div class="filters filter-toolbar" id="lego-filters">
               <div class="filter-group filter-group-reset">
                 <a aria-pressed="true" class="filter-tag active" data-filter="*" data-group="reset" href="#">All /
                   Reset</a>
+                <span aria-live="polite" class="text-muted" id="lego-filter-count"
+                  style="margin-left: 8px; white-space: nowrap"></span>
               </div>
               <div class="filter-group">
                 <span class="filter-group-label" id="lego-filter-map-type-label">Map Type</span>
@@ -124,10 +137,28 @@
                 <span class="filter-group-label" id="lego-filter-medium-label">Medium</span>
                 <div aria-labelledby="lego-filter-medium-label" class="filter-group-tags" role="group">
                   <a aria-pressed="false" class="filter-tag" data-filter=".tag_physical" data-group="medium"
-                    href="#">With
-                    Physical Build</a>
-                  <a aria-pressed="false" class="filter-tag" data-filter=".tag_digital" data-group="medium"
-                    href="#">Digital Only</a>
+                    href="#">Physical Build</a>
+                  <a aria-pressed="false" class="filter-tag" data-filter=".tag_digital" data-group="medium" href="#">3D
+                    Render</a>
+                  <a aria-pressed="false" class="filter-tag" data-filter=".tag_2d" data-group="medium" href="#">2D
+                    Graphic</a>
+                </div>
+              </div>
+              <div class="filter-group">
+                <span class="filter-group-label" id="lego-filter-scale-label">Scale</span>
+                <div aria-labelledby="lego-filter-scale-label" class="filter-group-tags" role="group"
+                  style="flex-wrap: wrap">
+                  <a aria-pressed="false" class="filter-tag" data-filter=".tag_global" data-group="scale"
+                    href="#">Celestial / Global</a>
+                  <a aria-pressed="false" class="filter-tag" data-filter=".tag_country" data-group="scale"
+                    href="#">Continent / Country</a>
+                  <a aria-pressed="false" class="filter-tag" data-filter=".tag_region" data-group="scale" href="#">State
+                    / Region</a>
+                  <span aria-hidden="true" style="flex-basis: 100%; height: 0"></span>
+                  <a aria-pressed="false" class="filter-tag" data-filter=".tag_city" data-group="scale" href="#">City /
+                    Street</a>
+                  <a aria-pressed="false" class="filter-tag" data-filter=".tag_icon" data-group="scale" href="#">Icon /
+                    Fictional / Other</a>
                 </div>
               </div>
             </div>
@@ -137,107 +168,107 @@
       <br>
       <div class="row">
         <!-- Modal: lego_wisconsin -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_topo tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_topo tag_region tag_award">
           <a class="portfolio-link" href="lego/lego_wisconsin.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Wisconsin" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Wisconsin" class="img-fluid round-corner portfolio-background"
               src="lego/lego_wisconsin_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_wisconsin.html" target="_blank">
-                LEGO Map of
+                LEGO Topographic
                 <br>
-                Wisconsin
+                Map of Wisconsin
               </a>
             </h4>
             <p class="text-muted">
-              Featured in Esri UC Plenary Session;
+              Featured in Esri UC Plenary;
               <br>
-              Most Unique Map, Best Student Map,
+              WLIA 2024 Most Unique Map,
               <br>
-              President’s Choice, People’s Choice
+              Best Student Map, President’s
               <br>
-              (Adult) in WLIA 2024 Map Contest
+              and People’s Choice (Adult)
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_colorado -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_region tag_award">
           <a class="portfolio-link" href="lego/lego_colorado.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Colorado" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Colorado" class="img-fluid round-corner portfolio-background"
               src="lego/lego_colorado_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_colorado.html" target="_blank">
-                LEGO Map of
+                LEGO Topographic
                 <br>
-                Colorado
+                Map of Colorado
               </a>
             </h4>
             <p class="text-muted">
-              Winner of Student
+              Winner of Student Artistic
               <br>
-              Artistic Section in
+              Section in GISCO Mapping
               <br>
-              GISCO Mapping Contest;
+              Contest, with each brick
               <br>
-              one brick = 10 sq mi
+              representing 10*10 sq mi
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_georgia -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_topo">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_topo tag_region">
           <a class="portfolio-link" href="lego/lego_georgia.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Georgia" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Georgia" class="img-fluid round-corner portfolio-background"
               src="lego/lego_georgia_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_georgia.html" target="_blank">
-                LEGO Style
-                <br>
-                Topographic
+                LEGO Topographic
                 <br>
                 Map of Georgia
               </a>
             </h4>
             <p class="text-muted">
-              Topographic map
+              A minimalist LEGO map with
               <br>
-              of Georgia with labels
+              five elevation levels, lakes,
               <br>
-              (1 dot represents 8*8 sq mi)
+              and major cities, each unit
+              <br>
+              representing 8*8 sq mi
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_arizona -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_region tag_award">
           <a class="portfolio-link" href="lego/lego_arizona.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Arizona" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Arizona" class="img-fluid round-corner portfolio-background"
               src="lego/lego_arizona_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -251,24 +282,24 @@
               </a>
             </h4>
             <p class="text-muted">
-              3D rendered graphics with labels;
+              3D rendered map with labels;
               <br>
-              winner of college student project,
+              college student project winner
               <br>
-              AGIC Symposium Maps Contest
+              in AGIC Symposium Maps Contest
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_new_zealand -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_country">
           <a class="portfolio-link" href="./lego/lego_new_zealand.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego NEW Zealand" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO NEW Zealand" class="img-fluid round-corner portfolio-background"
               src="./lego/lego_new_zealand_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -282,40 +313,40 @@
               </a>
             </h4>
             <p class="text-muted">
-              Displayed on Map Exhibition of
+              Displayed on Map Exhibition
               <br>
-              GeoCart'2024, New Zealand's
+              of GeoCart'2024, New Zealand's
               <br>
-              National Cartographic Conference
+              Cartographic Conference
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_north_america -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_topo tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_topo tag_country tag_award">
           <a class="portfolio-link" href="lego/lego_north_america.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego North America" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO North America" class="img-fluid round-corner portfolio-background"
               src="lego/lego_north_america_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_north_america.html" target="_blank">
-                LEGO Map of
+                LEGO Topographic
                 <br>
-                North America
+                Map of North America
               </a>
             </h4>
             <p class="text-muted">
-              Best Student Map in
+              Best Student Map in WLIA
               <br>
-              WLIA 2025 Map Contest;
+              2025 Map Contest, and now
               <br>
-              Collected by American
+              collected by the American
               <br>
               Geographical Society Library
             </p>
@@ -323,45 +354,45 @@
         </div>
 
         <!-- Modal: lego_quilt -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_2d tag_topo tag_city">
           <a class="portfolio-link" href="lego/lego_quilt.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Quilt" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Quilt" class="img-fluid round-corner portfolio-background"
               src="lego/lego_quilt_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_quilt.html" target="_blank">
-                Lego Style
+                LEGO Style
                 <br>
-                Map Quilt
+                Map Quilt for
                 <br>
-                for NACIS 2024
+                NACIS 2024
               </a>
             </h4>
             <p class="text-muted">
-              Contributing one
+              Contributing a LEGO style
               <br>
-              map quilt tile in
+              tile showing Seattle-Tacoma
               <br>
-              Seattle-Tacoma Area
+              to the conference map gallery
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_map_gallery -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_2d tag_topo tag_icon tag_award">
           <a class="portfolio-link" href="lego/lego_map_gallery.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego MAP Gallery" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO MAP Gallery" class="img-fluid round-corner portfolio-background"
               src="lego/lego_map_gallery_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -375,24 +406,24 @@
               </a>
             </h4>
             <p class="text-muted">
-              Runner-Up of Mapping
+              Runner-Up of Mapping Poster
               <br>
-              Poster Award in WLIA
+              Award in WLIA 2025 Map
               <br>
-              2025 Map Contest
+              Contest, with seven maps
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_tennessee -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_region">
           <a class="portfolio-link" href="./lego/lego_tennessee.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Tennessee" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Tennessee" class="img-fluid round-corner portfolio-background"
               src="./lego/lego_tennessee_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -404,26 +435,26 @@
               </a>
             </h4>
             <p class="text-muted">
-              3D rendered LEGO graphic
+              3D rendered LEGO graphic of
               <br>
-              using layered round tiles
+              layered round tiles, labeling
               <br>
-              with labels of physical features,
+              physical features, contour
               <br>
-              contour lines, and major cities
+              lines, and major cities
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_hemispheres -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_thematic">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_thematic tag_global">
           <a class="portfolio-link" href="lego/lego_hemispheres.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Hemispheres" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Hemispheres" class="img-fluid round-corner portfolio-background"
               src="lego/lego_hemispheres_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -435,57 +466,57 @@
               </a>
             </h4>
             <p class="text-muted">
-              Two abstract world maps
+              Two abstract world maps of
               <br>
-              made with LEGO round tiles;
+              LEGO round tiles: one shows
               <br>
-              one represents topography and
+              topography, and the other
               <br>
-              one displays different continents
+              displays the continents
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_election_2024 -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_thematic">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_thematic tag_country">
           <a class="portfolio-link" href="./lego/lego_election_2024.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Election 2024" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Election 2024" class="img-fluid round-corner portfolio-background"
               src="./lego/lego_election_2024_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="./lego/lego_election_2024.html" target="_blank">
-                LEGO Cartogram
+                LEGO Cartogram of
                 <br>
-                of U.S. Presidential
+                U.S. Presidential
                 <br>
                 Election 2024
               </a>
             </h4>
             <p class="text-muted">
-              Each blue/red round plates
+              Each 1x1 blue or red round
               <br>
-              represent a electoral vote
+              plate represents one electoral
               <br>
-              for Democrats/Republican
+              vote for Democrats/Republicans
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_ukraine -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_thematic">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_thematic tag_country">
           <a class="portfolio-link" href="./lego/lego_ukraine.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Ukraine" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Ukraine" class="img-fluid round-corner portfolio-background"
               src="./lego/lego_ukraine_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -497,11 +528,11 @@
               </a>
             </h4>
             <p class="text-muted">
-              Physical LEGO map in theme color
+              Physical LEGO map of Ukraine
               <br>
-              of Ukraine (blue and yellow),
+              in theme color (blue and
               <br>
-              with red cover showing
+              yellow), with red covers on
               <br>
               land invaded by Russia
             </p>
@@ -509,14 +540,14 @@
         </div>
 
         <!-- Modal: lego_madison_flag -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_simple tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_simple tag_city tag_award">
           <a class="portfolio-link" href="./lego/lego_madison_flag.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Madison Flag" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Madison Flag" class="img-fluid round-corner portfolio-background"
               src="./lego/lego_madison_flag_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -528,11 +559,11 @@
               </a>
             </h4>
             <p class="text-muted">
-              Representing the essential
+              Essential geography of the
               <br>
-              geography on Madison's
+              Madison city flag in LEGO:
               <br>
-              official city flag: lakes, isthmus,
+              lakes, isthmus, and the
               <br>
               capitol building with dome
             </p>
@@ -540,14 +571,14 @@
         </div>
 
         <!-- Modal: lego_room -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_simple">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_simple tag_city">
           <a class="portfolio-link" href="./lego/lego_room.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Room" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Room" class="img-fluid round-corner portfolio-background"
               src="./lego/lego_room_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -559,26 +590,26 @@
               </a>
             </h4>
             <p class="text-muted">
-              Abstract and fun 3D
+              An abstract and fun 3D model
               <br>
-              representation of apartment
+              of my apartment room layout,
               <br>
-              room layout using
+              built with the very limited
               <br>
-              LEGO elements
+              LEGO elements I had at hand
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_ireland -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_thematic">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_thematic tag_country">
           <a class="portfolio-link" href="lego/lego_ireland.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Ireland" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Ireland" class="img-fluid round-corner portfolio-background"
               src="lego/lego_ireland_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -590,9 +621,9 @@
               </a>
             </h4>
             <p class="text-muted">
-              Coastal cliffs and rolling hills
+              Coastal cliffs and rolling
               <br>
-              transformed into layered brick
+              hills transformed into brick
               <br>
               elevations across the island
               <br>
@@ -602,45 +633,45 @@
         </div>
 
         <!-- Modal: lego_california -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_topo tag_region">
           <a class="portfolio-link" href="lego/lego_california.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego California" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO California" class="img-fluid round-corner portfolio-background"
               src="lego/lego_california_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_california.html" target="_blank">
-                LEGO Style
+                LEGO Topographic
                 <br>
-                Topographic Map
-                <br>
-                of California
+                Map of California
               </a>
             </h4>
             <p class="text-muted">
               Pixelated topographic map
               <br>
-              with each brick representing
+              in six elevation levels, each
               <br>
-              25*25 square miles
+              brick representing 25*25 sq
+              <br>
+              mi, with major cities labeled
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_apple -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_region">
           <a class="portfolio-link" href="lego/lego_apple.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Apple" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Apple" class="img-fluid round-corner portfolio-background"
               src="lego/lego_apple_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -651,28 +682,27 @@
                 Topographic Map
                 <br>
                 of California
-                <br>
               </a>
             </h4>
             <p class="text-muted">
-              Featuring rainbow Apple logo
+              Featuring a rainbow Apple logo
               <br>
-              and iPod shuffle music player
+              and iPod shuffle player as a
               <br>
-              as a creative salute to Apple
+              creative salute to Apple
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_apple_maps -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_simple">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_simple tag_icon">
           <a class="portfolio-link" href="lego/lego_apple_maps.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Apple Maps" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Apple Maps" class="img-fluid round-corner portfolio-background"
               src="lego/lego_apple_maps_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -684,57 +714,57 @@
               </a>
             </h4>
             <p class="text-muted">
-              iOS design icon reinterpreted in
+              iOS icon reinterpreted in
               <br>
               LEGO as creative homage to
               <br>
-              Apple's mapping platform and
+              Apple's mapping platform
               <br>
-              its visual design language
+              and its visual language
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_pa -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_2d tag_topo tag_region">
           <a class="portfolio-link" href="lego/lego_pa.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego PA" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO PA" class="img-fluid round-corner portfolio-background"
               src="lego/lego_pa_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_pa.html" target="_blank">
-                LEGO Map of
+                LEGO Topographic
                 <br>
-                Pennsylvania
+                Map of Pennsylvania
               </a>
             </h4>
             <p class="text-muted">
-              Topography expressed through
+              Topography in colorful brick
               <br>
-              colorful brick elevation steps
+              elevation steps, capturing
               <br>
-              capturing mountain ranges and
+              mountain ranges and valleys
               <br>
-              valleys across the Keystone State
+              across the Keystone State
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_globe -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_global">
           <a class="portfolio-link" href="lego/lego_globe.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Globe" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Globe" class="img-fluid round-corner portfolio-background"
               src="lego/lego_globe_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -748,55 +778,55 @@
             <p class="text-muted">
               Curved LEGO tile assembly
               <br>
-              presents global geography from
+              presenting global geography
               <br>
-              spherical perspective showing all
+              from a spherical view with
               <br>
-              continents in one visualization
+              all continents in one model
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_marta -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_city">
           <a class="portfolio-link" href="lego/lego_marta.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Marta" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Marta" class="img-fluid round-corner portfolio-background"
               src="lego/lego_marta_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_marta.html" target="_blank">
-                LEGO Atlanta Metro
+                LEGO Atlanta
                 <br>
-                (MARTA) Map
+                Metro (MARTA) Map
               </a>
             </h4>
             <p class="text-muted">
-              Schematic showing four colored
+              Schematic of four colored
               <br>
-              subway routes and I-285 beltway
+              subway routes and the I-285
               <br>
-              converging to illustrate Atlanta's
+              beltway, showing Atlanta's
               <br>
-              transit network in LEGO form
+              transit network in LEGO
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_mini_ga -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_simple">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_simple tag_region">
           <a class="portfolio-link" href="lego/lego_mini_ga.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Mini GA" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Mini GA" class="img-fluid round-corner portfolio-background"
               src="lego/lego_mini_ga_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -808,26 +838,26 @@
               </a>
             </h4>
             <p class="text-muted">
-              State topography compressed at
+              State topography compressed
               <br>
-              miniature scale from mountain
+              at miniature scale, from the
               <br>
-              peaks to coastal plain and relief
+              mountain peaks to the coastal
               <br>
-              features of the Peach State
+              plain of the Peach State
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_uk_ie -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_country tag_award">
           <a class="portfolio-link" href="lego/lego_uk_ie.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego UK IE" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO UK IE" class="img-fluid round-corner portfolio-background"
               src="lego/lego_uk_ie_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -841,24 +871,24 @@
             <p class="text-muted">
               Four UK nations and Irish
               <br>
-              Republic distinguished through
+              Republic shown in distinct
               <br>
-              distinct brick patterns showing
+              brick patterns that reveal
               <br>
-              political and geographic divisions
+              their political boundaries
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_great_lakes -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_region tag_award">
           <a class="portfolio-link" href="lego/lego_great_lakes.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Great Lakes" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Great Lakes" class="img-fluid round-corner portfolio-background"
               src="lego/lego_great_lakes_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -874,22 +904,22 @@
             <p class="text-muted">
               Inland seas rendered with blue
               <br>
-              depths and surrounding landforms
+              depths and surrounding land,
               <br>
-              showing bathymetry
+              showing lake bathymetry
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_google_maps -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_simple">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_simple tag_icon">
           <a class="portfolio-link" href="lego/lego_google_maps.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Google Maps" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Google Maps" class="img-fluid round-corner portfolio-background"
               src="lego/lego_google_maps_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -901,26 +931,26 @@
               </a>
             </h4>
             <p class="text-muted">
-              Digital interface reinterpreted
+              Digital interface rebuilt with
               <br>
-              with brick textures, roads, and
+              brick textures, roads, and
               <br>
-              labels as playful homage to
+              labels as a playful homage
               <br>
-              mapping interface design
+              to mapping interface design
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_uga -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_simple">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_simple tag_region">
           <a class="portfolio-link" href="lego/lego_uga.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego UGA" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO UGA" class="img-fluid round-corner portfolio-background"
               src="lego/lego_uga_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -932,40 +962,40 @@
               </a>
             </h4>
             <p class="text-muted">
-              Topography combined with UGA's
+              Topography combined with the
               <br>
-              iconic Bulldog emblem expressing
+              iconic UGA Bulldog emblem,
               <br>
-              proud connection between campus
+              connecting campus pride with
               <br>
-              and state geography
+              Georgia's state geography
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_moon -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_global">
           <a class="portfolio-link" href="lego/lego_moon.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Moon" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Moon" class="img-fluid round-corner portfolio-background"
               src="lego/lego_moon_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_moon.html" target="_blank">
-                LEGO Moon
+                LEGO
                 <br>
-                Map
+                Moon Map
               </a>
             </h4>
             <p class="text-muted">
-              Lunar topography revealed through
+              Lunar topography revealed in
               <br>
-              grayscale brick relief showing
+              grayscale brick relief, with
               <br>
               maria, highlands, and impact
               <br>
@@ -975,14 +1005,14 @@
         </div>
 
         <!-- Modal: lego_lawrenceville -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_city">
           <a class="portfolio-link" href="lego/lego_lawrenceville.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Lawrenceville" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Lawrenceville" class="img-fluid round-corner portfolio-background"
               src="lego/lego_lawrenceville_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -994,26 +1024,26 @@
               </a>
             </h4>
             <p class="text-muted">
-              Street-scale mapping in LEGO
+              Local LEGO map of Lawrenceville
               <br>
-              capturing neighborhood character
+              in Georgia, depicting areas of
               <br>
-              through parcels and pathways of
+              different characters through
               <br>
-              Pittsburgh's historic district
+              detailed LEGO construction
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_madison_brt -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_city tag_award">
           <a class="portfolio-link" href="lego/lego_madison_brt.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Madison BRT" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Madison BRT" class="img-fluid round-corner portfolio-background"
               src="lego/lego_madison_brt_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -1027,55 +1057,55 @@
             <p class="text-muted">
               Transit routes and stations
               <br>
-              mapped with LEGO visualization
+              mapped in LEGO, revealing the
               <br>
-              revealing expansion plans and
+              expansion plans and future
               <br>
-              future growth of the system
+              growth of the BRT system
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_madison_christmas -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_simple tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_simple tag_city tag_award">
           <a class="portfolio-link" href="lego/lego_madison_christmas.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego Madison Christmas" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO Madison Christmas" class="img-fluid round-corner portfolio-background"
               src="lego/lego_madison_christmas_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_madison_christmas.html" target="_blank">
-                LEGO Christmas-
+                LEGO
                 <br>
-                Themed Map of
+                Christmas-Themed
                 <br>
-                Madison
+                Map of Madison
               </a>
             </h4>
             <p class="text-muted">
-              Festive winter wonderland with
+              Festive winter wonderland of
               <br>
               holiday lights, snow, and cheer
               <br>
-              through seasonal LEGO palette
+              in a seasonal LEGO palette
             </p>
           </div>
         </div>
 
         <!-- Modal: lego_british_isles -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_award">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_country tag_award">
           <a class="portfolio-link" href="lego/lego_british_isles.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego British Isles" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO British Isles" class="img-fluid round-corner portfolio-background"
               src="lego/lego_british_isles_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -1089,23 +1119,23 @@
               </a>
             </h4>
             <p class="text-muted">
-              Terrain from Scottish peaks to
+              Terrain from Scottish peaks
               <br>
-              English lowlands expressed
+              to English lowlands, shown
               <br>
               through different heights
             </p>
           </div>
         </div>
         <!-- Modal: lego_2026 -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_simple">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_simple tag_global">
           <a class="portfolio-link" href="lego/lego_2026.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for Lego 2026" class="img-fluid round-corner portfolio-background"
+            <img alt="Thumbnail for LEGO 2026" class="img-fluid round-corner portfolio-background"
               src="lego/lego_2026_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
@@ -1117,18 +1147,48 @@
               </a>
             </h4>
             <p class="text-muted">
-              Annual celebration with modern
+              Annual celebration in modern
               <br>
-              aesthetic rendered in colorful
+              aesthetic, rendered in bright
               <br>
-              bricks expressing optimism and
+              bricks expressing optimism
               <br>
-              hopes for the year ahead
+              and hopes for the year ahead
+            </p>
+          </div>
+        </div>
+        <!-- Modal: lego_heart_map -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_global">
+          <a class="portfolio-link" href="lego/lego_heart_map.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO Heart-Shape World Map in Werner Projection"
+              class="img-fluid round-corner portfolio-background" src="lego/lego_heart_map_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_heart_map.html" target="_blank">
+                LEGO Heart-Shape World
+                <br>
+                Map in Werner Projection
+              </a>
+            </h4>
+            <p class="text-muted">
+              A Valentine&#x27;s Day LEGO world
+              <br>
+              map with pink continents on
+              <br>
+              a pale blue heart-shaped
+              <br>
+              baseplate in Werner projection
             </p>
           </div>
         </div>
         <!-- Modal: us_pop_cartogram -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_thematic tag_country">
           <a class="portfolio-link" href="lego/us_pop_cartogram.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
@@ -1151,15 +1211,15 @@
               <br>
               represents one million people
               <br>
-              based on estimated 2025
+              based on estimated 2025 state
               <br>
-              state population
+              population, totaling 342 units
             </p>
           </div>
         </div>
 
         <!-- Modal: pokemon -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_icon">
           <a class="portfolio-link" href="lego/pokemon.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
@@ -1178,42 +1238,48 @@
               </a>
             </h4>
             <p class="text-muted">
-              LEGO-style tribute to
+              LEGO-style tribute to the
               <br>
-              Pokémon's 30th anniversary
+              30th anniversary of Pokémon,
               <br>
-              inspired by the classic
+              inspired by the classic Kanto
               <br>
-              Kanto Region (Red and Green)
+              Region (Red and Green)
             </p>
           </div>
         </div>
-        <!-- Modal: lego_wlia_icon -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_simple">
-          <a class="portfolio-link" href="lego/lego_wlia_icon.html" target="_blank">
+        <!-- Modal: lego_wlia_logo -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_simple tag_icon">
+          <a class="portfolio-link" href="lego/lego_wlia_logo.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
                 <i class="fas fa-plus fa-3x"></i>
               </div>
             </div>
-            <img alt="Thumbnail for LEGO WLIA Icon" class="img-fluid round-corner portfolio-background"
-              src="lego/lego_wlia_icon_thumbnail.jpg" />
+            <img alt="Thumbnail for LEGO WLIA Logo" class="img-fluid round-corner portfolio-background"
+              src="lego/lego_wlia_logo_thumbnail.jpg" />
           </a>
           <div class="portfolio-caption round-corner">
             <h4>
-              <a href="lego/lego_wlia_icon.html" target="_blank">
-                Framed LEGO Icon<br>of Wisconsin Land<br>Information<br>Association
+              <a href="lego/lego_wlia_logo.html" target="_blank">
+                LEGO Logo
+                <br>
+                of Wisconsin
+                <br>
+                Land Information
+                <br>
+                Association
               </a>
             </h4>
             <p class="text-muted">
-              Tribute to WLIA
-
-              featuring<br>a folded Wisconsin map
+              A tribute to WLIA featuring
+              <br>
+              a folded Wisconsin map
             </p>
           </div>
         </div>
         <!-- Modal: lego_st_patricks -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_country">
           <a class="portfolio-link" href="lego/lego_st_patricks.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
@@ -1226,9 +1292,9 @@
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_st_patricks.html" target="_blank">
-                LEGO Ireland Map
+                LEGO Ireland
                 <br>
-                in Theme of
+                Map in Theme of
                 <br>
                 St. Patrick's Day
               </a>
@@ -1236,14 +1302,44 @@
             <p class="text-muted">
               Vertical mosaic celebrating
               <br>
-              Irish geography, culture,
+              Irish geography, culture, and
               <br>
-              and St. Patrick's Day
+              St. Patrick's Day festival
+            </p>
+          </div>
+        </div>
+        <!-- Modal: lego_nacis_logo -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_icon">
+          <a class="portfolio-link" href="lego/lego_nacis_logo.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO NACIS Transit Map Logo" class="img-fluid round-corner portfolio-background"
+              src="lego/lego_nacis_logo_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_nacis_logo.html" target="_blank">
+                LEGO NACIS
+                <br>
+                Transit Map Logo
+              </a>
+            </h4>
+            <p class="text-muted">
+              A framed LEGO icon of the
+              <br>
+              NACIS wordmark, redrawn as
+              <br>
+              colorful transit-style routes
+              <br>
+              on a classic white baseplate
             </p>
           </div>
         </div>
         <!-- Modal: lego_savannah -->
-        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_city">
           <a class="portfolio-link" href="lego/lego_savannah.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
@@ -1256,24 +1352,24 @@
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_savannah.html" target="_blank">
-                LEGO Map of
+                LEGO Map
                 <br>
-                Savannah Historic
+                of Savannah
                 <br>
-                District
+                Historic District
               </a>
             </h4>
             <p class="text-muted">
-              Tribute to Savannah's
+              Tribute to the ward-and-square
               <br>
-              ward-and-square urban form
+              urban form of Savannah,
               <br>
-              through LEGO structure
+              rebuilt in LEGO structure
             </p>
           </div>
         </div>
         <!-- Modal: lego_texas -->
-        <div class="col-md-4 col-sm-6 portfolio-item">
+        <div class="col-md-4 col-sm-6 portfolio-item tag_2d tag_topo tag_region">
           <a class="portfolio-link" href="lego/lego_texas.html" target="_blank">
             <div class="portfolio-hover">
               <div class="portfolio-hover-content">
@@ -1286,15 +1382,356 @@
           <div class="portfolio-caption round-corner">
             <h4>
               <a href="lego/lego_texas.html" target="_blank">
-                LEGO Topographic<br>Map of Texas
+                LEGO Topographic
+                <br>
+                Map of Texas
               </a>
             </h4>
             <p class="text-muted">
-              Brick-built terrain<br>representation
-
-              translating<br>Texas landforms into
+              Brick-built terrain translating
               <br>
-              layered LEGO topography
+              the broad landforms of Texas
+              <br>
+              into layered LEGO topography
+              <br>
+              in a cute pixelated style
+            </p>
+          </div>
+        </div>
+
+        <!-- Modal: lego_antarctica -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_topo tag_country">
+          <a class="portfolio-link" href="lego/lego_antarctica.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO Antarctica" class="img-fluid round-corner portfolio-background"
+              src="lego/lego_antarctica_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_antarctica.html" target="_blank">
+                LEGO Topographic-
+                <br>
+                Bathymetric Map
+                <br>
+                of Antarctica
+              </a>
+            </h4>
+            <p class="text-muted">
+              Layered ice-sheet relief and
+              <br>
+              the surrounding ocean, with a
+              <br>
+              playful LEGO penguin figure
+            </p>
+          </div>
+        </div>
+        <!-- Modal: lego_mini_map_book -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_simple tag_icon">
+          <a class="portfolio-link" href="lego/lego_mini_map_book.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for Mini LEGO Map Book" class="img-fluid round-corner portfolio-background"
+              src="lego/lego_mini_map_book_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_mini_map_book.html" target="_blank">
+                Mini LEGO
+                <br>
+                Map Book
+              </a>
+            </h4>
+            <p class="text-muted">
+              A white mini LEGO book with
+              <br>
+              four map pages: Georgia,
+              <br>
+              Wisconsin, North America,
+              <br>
+              and a heart-shaped world map
+            </p>
+          </div>
+        </div>
+
+        <!-- Modal: lego_illinois -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_topo tag_region">
+          <a class="portfolio-link" href="lego/lego_illinois.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO Illinois" class="img-fluid round-corner portfolio-background"
+              src="lego/lego_illinois_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_illinois.html" target="_blank">
+                LEGO Topographic
+                <br>
+                Map of Illinois
+              </a>
+            </h4>
+            <p class="text-muted">
+              Earth-toned and green pieces
+              <br>
+              depicting Illinois in a grid
+              <br>
+              of 10-mile units, marking
+              <br>
+              Springfield and major cities
+            </p>
+          </div>
+        </div>
+
+        <!-- Modal: lego_pokemon_hoenn -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_icon">
+          <a class="portfolio-link" href="lego/lego_pokemon_hoenn.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO Pokemon Hoenn Map" class="img-fluid round-corner portfolio-background"
+              src="lego/lego_pokemon_hoenn_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_pokemon_hoenn.html" target="_blank">
+                LEGO Pokemon
+                <br>
+                Hoenn Map
+              </a>
+            </h4>
+            <p class="text-muted">
+              Cities, routes, forests, and
+              <br>
+              waterways of Hoenn region in
+              <br>
+              Pokemon, with place names in
+              <br>
+              Chinese, English, and Japanese
+            </p>
+          </div>
+        </div>
+        <!-- Modal: lego_new_york -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_2d tag_topo tag_region">
+          <a class="portfolio-link" href="lego/lego_new_york.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO New York" class="img-fluid round-corner portfolio-background"
+              src="lego/lego_new_york_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_new_york.html" target="_blank">
+                LEGO Topographic
+                <br>
+                Map of New York
+              </a>
+            </h4>
+            <p class="text-muted">
+              LEGO terrain of New York from
+              <br>
+              the Allegheny Plateau to the
+              <br>
+              Adirondack Mountains and Long
+              <br>
+              Island, with major cities
+            </p>
+          </div>
+        </div>
+
+        <!-- Modal: lego_west_virginia -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_2d tag_topo tag_region">
+          <a class="portfolio-link" href="lego/lego_west_virginia.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO West Virginia" class="img-fluid round-corner portfolio-background"
+              src="lego/lego_west_virginia_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_west_virginia.html" target="_blank">
+                LEGO Topographic
+                <br>
+                Map of West Virginia
+              </a>
+            </h4>
+            <p class="text-muted">
+              West Virginia in a grid of
+              <br>
+              10-mile units, using green-to-
+              <br>
+              brown terrain and stars for
+              <br>
+              Charleston and other cities
+            </p>
+          </div>
+        </div>
+        <!-- Modal: lego_mini_usa -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_physical tag_topo tag_country">
+          <a class="portfolio-link" href="lego/lego_mini_usa.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO Mini Topographic USA" class="img-fluid round-corner portfolio-background"
+              src="lego/lego_mini_usa_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_mini_usa.html" target="_blank">
+                LEGO Mini
+                <br>
+                Topographic USA
+              </a>
+            </h4>
+            <p class="text-muted">
+              Miniature U.S. terrain in
+              <br>
+              LEGO with Alaska and Hawaii,
+              <br>
+              plus a framed second version
+              <br>
+              and a small American flag
+            </p>
+          </div>
+        </div>
+
+        <!-- Modal: lego_xian -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_2d tag_topo tag_city">
+          <a class="portfolio-link" href="lego/lego_xian.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO Xi&#x27;an" class="img-fluid round-corner portfolio-background"
+              src="lego/lego_xian_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_xian.html" target="_blank">
+                LEGO Topographic
+                <br>
+                Map of Xi&#x27;an, China
+              </a>
+            </h4>
+            <p class="text-muted">
+              Regional elevation of Xi&#x27;an
+              <br>
+              with a highlighted urban area,
+              <br>
+              in a compact grid of colored
+              <br>
+              LEGO units around the city
+            </p>
+          </div>
+        </div>
+
+        <!-- Modal: lego_conus -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_topo tag_country">
+          <a class="portfolio-link" href="lego/lego_conus.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO Maps of Contiguous U.S." class="img-fluid round-corner portfolio-background"
+              src="lego/lego_conus_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_conus.html" target="_blank">
+                LEGO Maps of
+                <br>
+                Contiguous U.S.
+              </a>
+            </h4>
+            <p class="text-muted">
+              A paired LEGO study of the
+              <br>
+              contiguous U.S., combining
+              <br>
+              territorial history with a
+              <br>
+              local topographic view
+            </p>
+          </div>
+        </div>
+        <!-- Modal: lego_missouri -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_2d tag_topo tag_region">
+          <a class="portfolio-link" href="lego/lego_missouri.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for LEGO Topographic Map of Missouri"
+              class="img-fluid round-corner portfolio-background" src="lego/lego_missouri_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_missouri.html" target="_blank">
+                LEGO Topographic
+                <br>
+                Map of Missouri
+              </a>
+            </h4>
+            <p class="text-muted">
+              LEGO map of Missouri&#x27;s
+              <br>
+              terrain, from state capital
+              <br>
+              to major and smaller cities
+              <br>
+              across varied landscapes
+            </p>
+          </div>
+        </div>
+
+        <!-- Modal: lego_baygeo -->
+        <div class="col-md-4 col-sm-6 portfolio-item tag_digital tag_thematic tag_region">
+          <a class="portfolio-link" href="lego/lego_baygeo.html" target="_blank">
+            <div class="portfolio-hover">
+              <div class="portfolio-hover-content">
+                <i class="fas fa-plus fa-3x"></i>
+              </div>
+            </div>
+            <img alt="Thumbnail for Mapping BayGeo Membership in LEGO Style"
+              class="img-fluid round-corner portfolio-background" src="lego/lego_baygeo_thumbnail.jpg" />
+          </a>
+          <div class="portfolio-caption round-corner">
+            <h4>
+              <a href="lego/lego_baygeo.html" target="_blank">
+                Mapping BayGeo
+                <br>
+                Membership in
+                <br>
+                LEGO Style
+              </a>
+            </h4>
+            <p class="text-muted">
+              BayGeo LEGO map exploring
+              <br>
+              terrain, proportional symbols,
+              <br>
+              color, size, and hierarchy
             </p>
           </div>
         </div>
@@ -1311,47 +1748,53 @@
             <div class="modal-body">
               <!-- Project Details Go Here -->
 
-              <p id="lego-outro">
-                Thanks for following along! My LEGO mapping journey began as small experiments driven by curiosity.
-                Before 2024, I had never considered LEGO a serious
-                cartographic medium, and then I wanted to test whether such bricks could represent landscapes
-                and geographic phenomena in an engaging way.
-                <br><br>
-                Over time, the projects developed in two main directions: topographic maps that suggest topography and
-                bathymetry, and thematic maps that explore political, urban, transportation, or symbolic topics. The
-                works appear as physical built models or digitally rendered images, depending on scale, intent, and
-                context.
-                <br><br>
-                I love seeing how others experiment with LEGO maps. My own LEGO mapping workflow grows out of a
-                GIS/cartography perspective, which makes these projects quite different from most LEGO maps I have
-                encountered. Such differences naturally bring their own strengths and trade-offs, and I find this
-                diversity really exciting.
-                <br><br>
-                I truly believe this is a valuable exploration, especially for children's geographic education and for
-                making spatial thinking more accessible. I hope more people will join in with their own styles and
-                ideas, so we can keep expanding what maps + bricks can be. I would love your feedback as this LEGO
-                mapping journey
-                continues!
-                <br><br>
-                If you would like to learn more about my LEGO mapping stories, you can read my
-                <a href="https://www.esri.com/about/newsroom/arcuser/designing-lego-maps-brick-by-brick"
-                  target="_blank">featured interview</a> on Esri ArcUser, check out my
-                <a href="https://www.youtube.com/watch?v=_P61oQg7SQ0&list=PLjoFPwa6lY2bfcGOUMB6pIyof8bfqRPc9&index=3"
-                  target="_blank">8-minute lightning talk</a> at NACIS, and my
-                <a href="https://www.youtube.com/watch?v=M_xL1eX7yqc&list=PLjoFPwa6lY2bfcGOUMB6pIyof8bfqRPc9&index=5"
-                  target="_blank">hour-long invited talk</a> for GIS-Colorado.
+              <div style="width: 100%; margin: 0 auto;">
+                <div id="lego-journey-map"
+                  style="height: 520px; width: 100%; border: 1px solid #d7dce0; border-radius: 8px;"></div>
+              </div>
+              <p class="text-muted text-center" style="margin-top: 10px; margin-bottom: 18px;">Places in my LEGO maps
               </p>
 
-              <div style="width: 100%; margin: 18px auto 0;">
-                <div id="lego-journey-map"
-                  style="height: 380px; width: 100%; border: 1px solid #d7dce0; border-radius: 8px;"></div>
-              </div>
-              <p class="text-muted text-center" style="margin-top: 10px; margin-bottom: 0;">Places in my LEGO maps</p>
+              <p id="lego-outro">
+                Thanks for following along! My LEGO mapping journey began with a simple question: how far could LEGO
+                bricks be pushed as a medium for cartography? Before 2024, I had never seriously considered LEGO for
+                mapping. What began as small experiments soon grew into an ongoing project shared through libraries,
+                museums, universities, GIS Day programs, cartography conferences, LEGO-fan conventions, toy stores, and
+                many other community events and public spaces.
+                <br><br>
+                The project has gradually developed along two main directions. My topographic maps explore terrain and
+                bathymetry through simplified forms, elevation levels, and physical depth, while my thematic maps use
+                LEGO-inspired visual languages to represent political geography, cities, transportation, climate, and
+                other geographic phenomena. Depending on the scale, subject, and purpose, each map may become a
+                physical build, a 3D render, or a 2D graphic.
+                <br><br>
+                My approach grows directly from my background in GIS and cartography. I treat LEGO not simply as a
+                material for reproducing the shape of a place, but as a constrained cartographic language: studs,
+                bricks, colors, layers, and grids become tools for abstraction, classification, symbolization, and
+                storytelling. These constraints inevitably involve trade-offs, but they are also what make the design
+                process so interesting.
+                <br><br>
+                I see particular potential in LEGO mapping for geographic education and public engagement. Maps built
+                from a familiar and playful medium can make terrain, scale, spatial patterns, and geographic
+                relationships more tangible, especially for children and audiences who may not normally engage with
+                cartography. At the same time, there is no single way to make a LEGO map. I am always excited to see
+                others develop their own approaches, and I hope more people will experiment with what maps + bricks can
+                become.
+                <br><br>
+                If you would like to explore the stories and ideas behind the project, you can read my
+                <a href="https://www.esri.com/about/newsroom/arcuser/designing-lego-maps-brick-by-brick"
+                  target="_blank">featured interview</a> in Esri ArcUser, watch my
+                <a href="https://www.youtube.com/watch?v=_P61oQg7SQ0&list=PLjoFPwa6lY2bfcGOUMB6pIyof8bfqRPc9&index=3"
+                  target="_blank">8-minute lightning talk</a> at NACIS, or watch my
+                <a href="https://www.youtube.com/watch?v=M_xL1eX7yqc&list=PLjoFPwa6lY2bfcGOUMB6pIyof8bfqRPc9&index=5"
+                  target="_blank">hour-long invited talk</a> for GIS Colorado. I would love to hear your ideas and
+                feedback as this LEGO mapping journey continues!
+              </p>
 
               <br>
 
-              <img class="img-fluid round-corner lego-qr-image" style="margin-bottom: 6px;" src="/lego/lego_qr_code.jpg"
-                alt="Lego QR Code image" />
+              <img class="img-fluid round-corner lego-qr-image" style="margin-bottom: 6px; max-width: 384px;"
+                src="/lego/lego_qr_code.jpg" alt="LEGO QR Code image" />
               <p class="text-muted text-center" style="margin-top: 0; margin-bottom: 0;">A LEGO QR code of my website
               </p>
 
@@ -1475,7 +1918,7 @@
 
   <!-- Custom scripts for this template -->
   <script src=".//js/main.js"></script>
-  <script src=".//js/lego.js"></script>
+  <script src="js/lego.js?v=20261017"></script>
 </body>
 
 </html>

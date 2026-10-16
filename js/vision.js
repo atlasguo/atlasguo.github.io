@@ -21,11 +21,11 @@
   });
   L.control.attribution({ prefix: false }).addTo(map);
 
-  L.tileLayer("https://a.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png", {
-    maxZoom: 19,
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom: 16,
     updateWhenIdle: true,
     noWrap: true,
-    attribution: "&copy; OpenStreetMap contributors &copy; CARTO"
+    attribution: "Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ"
   }).addTo(map);
 
   map.createPane("visionTooltipTop");
@@ -85,7 +85,7 @@
       lng: -83.3576,
       popup: {
         title: "Athens",
-        lines: ["2015-2017, occasionally afterwards", "University of Georgia"]
+        lines: ["2015-2017 (occasionally afterwards)", "University of Georgia"]
       }
     },
     {
@@ -94,7 +94,7 @@
       lng: -89.4012,
       popup: {
         title: "Madison",
-        lines: ["2017-2026, occasionally absent", "University of Wisconsin-Madison"]
+        lines: ["2017-2026 (occasionally absent)", "University of Wisconsin-Madison"]
       }
     },
     {
@@ -104,6 +104,15 @@
       popup: {
         title: "Cupertino",
         lines: ["2025", "Apple Inc. (Internship)"]
+      }
+    },
+    {
+      name: "San Jose",
+      lat: 37.3382,
+      lng: -121.8863,
+      popup: {
+        title: "San Jose",
+        lines: ["2026"]
       }
     }
   ];

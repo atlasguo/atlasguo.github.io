@@ -251,7 +251,7 @@
                 L.latLng(85.05112878, 180)
             );
             var initialCenter = L.latLng(0, 0);
-            var initialZoom = 1;
+            var initialZoom = 2;
 
             var map = L.map("null-island-map", {
                 attributionControl: false,
@@ -263,11 +263,10 @@
             }).setView([initialCenter.lat, initialCenter.lng], initialZoom);
             L.control.attribution({ prefix: false }).addTo(map);
 
-            L.tileLayer("https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png", {
-                maxZoom: 19,
-                subdomains: "abcd",
+            L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+                maxZoom: 16,
                 noWrap: true,
-                attribution: "&copy; OpenStreetMap contributors &copy; CARTO"
+                attribution: "Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ"
             }).addTo(map);
 
             L.circleMarker([0, 0], {
@@ -298,7 +297,7 @@
                     btn.style.letterSpacing = "0.1px";
                     L.DomEvent.disableClickPropagation(container);
                     L.DomEvent.on(btn, "click", function () {
-                        map.setView([0, 0], 1, { animate: true });
+                        map.setView([0, 0], initialZoom, { animate: true });
                     });
                     L.DomEvent.on(btn, "mouseover", function () {
                         btn.style.background = "#f2f2f2";

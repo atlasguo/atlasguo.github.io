@@ -11,6 +11,7 @@
     var $searchClear = $('#lego-search-clear');
     var $filters = $('#lego-filters');
     var $filtersLabel = $('#lego-filters-label');
+    var $filterCount = $('#lego-filter-count');
     var $intro = $('#lego-intro');
     var $outro = $('#lego-outro');
     var $items = $('.portfolio-item').filter(function () {
@@ -19,6 +20,7 @@
     var resizeTimer = null;
     var mapTypeFilter = '*';
     var mediumFilter = '*';
+    var scaleFilter = '*';
 
 
     var syncCardShellWidths = function () {
@@ -55,7 +57,8 @@
     var matchesFilter = function ($item) {
       var matchMapType = mapTypeFilter === '*' ? true : $item.is(mapTypeFilter);
       var matchMedium = mediumFilter === '*' ? true : $item.is(mediumFilter);
-      return matchMapType && matchMedium;
+      var matchScale = scaleFilter === '*' ? true : $item.is(scaleFilter);
+      return matchMapType && matchMedium && matchScale;
     };
 
     var syncFilterState = function () {
@@ -64,7 +67,7 @@
       }
       $filters.find('a[data-filter]').removeClass('active').attr('aria-pressed', 'false');
 
-      var isResetActive = mapTypeFilter === '*' && mediumFilter === '*';
+      var isResetActive = mapTypeFilter === '*' && mediumFilter === '*' && scaleFilter === '*';
       $filters.find('a[data-group="reset"]').toggleClass('active', isResetActive).attr('aria-pressed', isResetActive ? 'true' : 'false');
 
       if (mapTypeFilter !== '*') {
@@ -73,6 +76,9 @@
       if (mediumFilter !== '*') {
         $filters.find('a[data-group="medium"][data-filter="' + mediumFilter + '"]').addClass('active').attr('aria-pressed', 'true');
       }
+      if (scaleFilter !== '*') {
+        $filters.find('a[data-group="scale"][data-filter="' + scaleFilter + '"]').addClass('active').attr('aria-pressed', 'true');
+      }
     };
 
     var applyView = function () {
@@ -80,7 +86,6 @@
       var hasSearch = query.length > 0;
 
       $searchWrap.toggleClass('has-value', hasSearch);
-      $intro.toggleClass('is-hidden', hasSearch);
       $outro.removeClass('is-hidden');
       $filters.add($filtersLabel).toggleClass('is-hidden', hasSearch);
 
@@ -89,6 +94,12 @@
         var visible = matchesSearch($item, query) && matchesFilter($item);
         $item.toggleClass('is-hidden', !visible);
       });
+
+      // Show how many cards are currently visible out of all cards.
+      var visibleCount = $items.filter(function () {
+        return !$(this).hasClass('is-hidden');
+      }).length;
+      $filterCount.text('Showing ' + visibleCount + ' of ' + $items.length + ' maps  (oldest to newest)');
 
       syncCardShellWidths();
     };
@@ -110,10 +121,13 @@
       if (group === 'reset') {
         mapTypeFilter = '*';
         mediumFilter = '*';
+        scaleFilter = '*';
       } else if (group === 'map_type') {
         mapTypeFilter = mapTypeFilter === nextFilter ? '*' : nextFilter;
       } else if (group === 'medium') {
         mediumFilter = mediumFilter === nextFilter ? '*' : nextFilter;
+      } else if (group === 'scale') {
+        scaleFilter = scaleFilter === nextFilter ? '*' : nextFilter;
       } else {
         mapTypeFilter = mapTypeFilter === nextFilter ? '*' : nextFilter;
       }
@@ -161,11 +175,11 @@
   });
   L.control.attribution({ prefix: false }).addTo(map);
 
-  L.tileLayer("https://a.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png", {
-    maxZoom: 19,
+  L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom: 16,
     updateWhenIdle: true,
     noWrap: true,
-    attribution: "&copy; OpenStreetMap contributors &copy; CARTO"
+    attribution: "Tiles &copy; Esri &mdash; Esri, DeLorme, NAVTEQ"
   }).addTo(map);
 
   map.createPane("legoTooltipTop");
@@ -176,42 +190,43 @@
   var places = [
     {
       name: "Wisconsin",
-      lat: 44.6243,
-      lng: -89.9941,
+      lat: 44.6429,
+      lng: -89.7357,
       popup: {
         title: "Wisconsin",
         items: [
-          { label: "LEGO Map of Wisconsin", href: "lego/lego_wisconsin.html" }
+          { label: "LEGO Topographic Map of Wisconsin", href: "lego/lego_wisconsin.html" },
+          { label: "LEGO Logo of Wisconsin Land Information Association", href: "lego/lego_wlia_logo.html" }
         ]
       }
     },
     {
       name: "Colorado",
-      lat: 39.1130,
-      lng: -105.3589,
+      lat: 38.9991,
+      lng: -105.5468,
       popup: {
         title: "Colorado",
         items: [
-          { label: "LEGO Map of Colorado", href: "lego/lego_colorado.html" }
+          { label: "LEGO Topographic Map of Colorado", href: "lego/lego_colorado.html" }
         ]
       }
     },
     {
       name: "Georgia",
-      lat: 32.6415,
-      lng: -83.4426,
+      lat: 32.6541,
+      lng: -83.4527,
       popup: {
         title: "Georgia",
         items: [
-          { label: "LEGO Style Topographic Map of Georgia", href: "lego/lego_georgia.html" },
+          { label: "LEGO Topographic Map of Georgia", href: "lego/lego_georgia.html" },
           { label: "Mini LEGO Map of Georgia", href: "lego/lego_mini_ga.html" }
         ]
       }
     },
     {
       name: "Arizona",
-      lat: 34.1682,
-      lng: -111.9309,
+      lat: 34.2919,
+      lng: -111.6610,
       popup: {
         title: "Arizona",
         items: [
@@ -221,8 +236,8 @@
     },
     {
       name: "New Zealand",
-      lat: -41.2865,
-      lng: 174.7762,
+      lat: -41.8111,
+      lng: 172.6674,
       popup: {
         title: "New Zealand",
         items: [
@@ -232,30 +247,31 @@
     },
     {
       name: "North America",
-      lat: 45.0000,
-      lng: -100.0000,
+      lat: 56.4933,
+      lng: -92.3145,
       popup: {
         title: "North America",
         items: [
-          { label: "LEGO Map of North America", href: "lego/lego_north_america.html" }
+          { label: "LEGO Topographic Map of North America", href: "lego/lego_north_america.html" },
+          { label: "LEGO NACIS Transit Map Logo", href: "lego/lego_nacis_logo.html" }
         ]
       }
     },
     {
       name: "Seattle-Tacoma",
-      lat: 47.2529,
-      lng: -122.4443,
+      lat: 47.5529,
+      lng: -121.8636,
       popup: {
         title: "Seattle-Tacoma Area",
         items: [
-          { label: "Lego Style Map Quilt for NACIS 2024", href: "lego/lego_quilt.html" }
+          { label: "LEGO Style Map Quilt for NACIS 2024", href: "lego/lego_quilt.html" }
         ]
       }
     },
     {
       name: "Tennessee",
-      lat: 35.8580,
-      lng: -86.3505,
+      lat: 35.8468,
+      lng: -86.3418,
       popup: {
         title: "Tennessee",
         items: [
@@ -265,13 +281,14 @@
     },
     {
       name: "United States",
-      lat: 39.8283,
-      lng: -98.5795,
+      lat: 45.6795,
+      lng: -112.5518,
       popup: {
         title: "United States",
         items: [
           { label: "LEGO Cartogram of U.S. Presidential Election 2024", href: "lego/lego_election_2024.html" },
-          { label: "Gridded Cartogram of U.S. Population", href: "lego/us_pop_cartogram.html" }
+          { label: "Gridded Cartogram of U.S. Population", href: "lego/us_pop_cartogram.html" },
+          { label: "LEGO Mini Topographic USA", href: "lego/lego_mini_usa.html" }
         ]
       }
     },
@@ -284,7 +301,10 @@
         items: [
           { label: "LEGO Cube Globe", href: "lego/lego_globe.html" },
           { label: "LEGO Moon Map", href: "lego/lego_moon.html" },
-          { label: "LEGO 2026 New Year Map", href: "lego/lego_2026.html" }
+          { label: "LEGO 2026 New Year Map", href: "lego/lego_2026.html" },
+          { label: "A Mini Gallery of LEGO Style Topographic Maps", href: "lego/lego_map_gallery.html" },
+          { label: "LEGO Heart-Shape World Map in Werner Projection", href: "lego/lego_heart_map.html" },
+          { label: "Mini LEGO Map Book", href: "lego/lego_mini_map_book.html" }
         ]
       }
     },
@@ -312,8 +332,8 @@
     },
     {
       name: "Ukraine",
-      lat: 49.0000,
-      lng: 31.0000,
+      lat: 49.1587,
+      lng: 31.2529,
       popup: {
         title: "Ukraine",
         items: [
@@ -330,29 +350,31 @@
         items: [
           { label: "3D LEGO Map of Madison City Flag", href: "lego/lego_madison_flag.html" },
           { label: "LEGO Madison BRT Map", href: "lego/lego_madison_brt.html" },
-          { label: "LEGO Christmas- Themed Map of Madison", href: "lego/lego_madison_christmas.html" }
+          { label: "LEGO Christmas-Themed Map of Madison", href: "lego/lego_madison_christmas.html" },
+          { label: "LEGO Micromapping of Room Layout", href: "lego/lego_room.html" }
         ]
       }
     },
     {
       name: "Ireland",
-      lat: 53.1424,
-      lng: -7.6921,
+      lat: 53.4278,
+      lng: -7.8836,
       popup: {
         title: "Ireland",
         items: [
-          { label: "Mini LEGO Map of Ireland", href: "lego/lego_ireland.html" }
+          { label: "Mini LEGO Map of Ireland", href: "lego/lego_ireland.html" },
+          { label: "LEGO Ireland Map in Theme of St. Patrick's Day", href: "lego/lego_st_patricks.html" }
         ]
       }
     },
     {
       name: "California",
-      lat: 36.7783,
-      lng: -119.4179,
+      lat: 37.2421,
+      lng: -119.6059,
       popup: {
         title: "California",
         items: [
-          { label: "LEGO Style Topographic Map of California", href: "lego/lego_california.html" },
+          { label: "LEGO Topographic Map of California", href: "lego/lego_california.html" },
           { label: "Apple-Themed Topographic Map of California", href: "lego/lego_apple.html" }
         ]
       }
@@ -370,12 +392,12 @@
     },
     {
       name: "Pennsylvania",
-      lat: 40.8781,
-      lng: -77.7996,
+      lat: 40.8985,
+      lng: -77.8413,
       popup: {
         title: "Pennsylvania",
         items: [
-          { label: "LEGO Map of Pennsylvania", href: "lego/lego_pa.html" }
+          { label: "LEGO Topographic Map of Pennsylvania", href: "lego/lego_pa.html" }
         ]
       }
     },
@@ -403,8 +425,8 @@
     },
     {
       name: "Great Lakes",
-      lat: 44.8000,
-      lng: -84.5000,
+      lat: 45.3382,
+      lng: -84.7721,
       popup: {
         title: "Great Lakes",
         items: [
@@ -436,8 +458,8 @@
     },
     {
       name: "British Isles",
-      lat: 54.5000,
-      lng: -4.5000,
+      lat: 53.9169,
+      lng: -4.0203,
       popup: {
         title: "British Isles",
         items: [
@@ -448,12 +470,136 @@
     },
     {
       name: "Kanto",
-      lat: 35.6762,
-      lng: 139.6503,
+      lat: 36.1077,
+      lng: 139.6903,
       popup: {
         title: "Kanto, Japan",
         items: [
-          { label: "Pokemon Kanto Region Map", href: "lego/pokemon.html" }
+          { label: "Pokémon Kanto Region Map", href: "lego/pokemon.html" }
+        ]
+      }
+    },
+    {
+      name: "Kyushu",
+      lat: 32.6233,
+      lng: 130.7741,
+      popup: {
+        title: "Kyushu, Japan",
+        items: [
+          { label: "LEGO Pokemon Hoenn Map", href: "lego/lego_pokemon_hoenn.html" }
+        ]
+      }
+    }
+  ,
+    {
+      name: "Missouri",
+      lat: 38.3702,
+      lng: -92.4841,
+      popup: {
+        title: "Missouri",
+        items: [
+          { label: "LEGO Topographic Map of Missouri", href: "lego/lego_missouri.html" }
+        ]
+      }
+    }
+  ,
+    {
+      name: "Contiguous U.S.",
+      lat: 39.5259,
+      lng: -99.1270,
+      popup: {
+        title: "Contiguous U.S.",
+        items: [
+          { label: "LEGO Maps of Contiguous U.S.", href: "lego/lego_conus.html" }
+        ]
+      }
+    }
+  ,
+    {
+      name: "San Francisco Bay Area",
+      lat: 37.9924,
+      lng: -122.2320,
+      popup: {
+        title: "San Francisco Bay Area",
+        items: [
+          { label: "Mapping BayGeo Membership in LEGO Style", href: "lego/lego_baygeo.html" }
+        ]
+      }
+    },
+    {
+      name: "Texas",
+      lat: 31.5003,
+      lng: -99.3554,
+      popup: {
+        title: "Texas",
+        items: [
+          { label: "LEGO Topographic Map of Texas", href: "lego/lego_texas.html" }
+        ]
+      }
+    },
+    {
+      name: "Illinois",
+      lat: 40.1266,
+      lng: -89.1544,
+      popup: {
+        title: "Illinois",
+        items: [
+          { label: "LEGO Topographic Map of Illinois", href: "lego/lego_illinois.html" }
+        ]
+      }
+    },
+    {
+      name: "New York",
+      lat: 42.9902,
+      lng: -75.6892,
+      popup: {
+        title: "New York",
+        items: [
+          { label: "LEGO Topographic Map of New York", href: "lego/lego_new_york.html" }
+        ]
+      }
+    },
+    {
+      name: "West Virginia",
+      lat: 38.6468,
+      lng: -80.6114,
+      popup: {
+        title: "West Virginia",
+        items: [
+          { label: "LEGO Topographic Map of West Virginia", href: "lego/lego_west_virginia.html" }
+        ]
+      }
+    },
+    {
+      name: "Xi'an",
+      lat: 34.3416,
+      lng: 108.9398,
+      popup: {
+        title: "Xi'an, China",
+        items: [
+          { label: "LEGO Topographic Map of Xi'an, China", href: "lego/lego_xian.html" }
+        ]
+      }
+    },
+    {
+      name: "Savannah",
+      lat: 32.0809,
+      lng: -81.0912,
+      popup: {
+        title: "Savannah, Georgia",
+        items: [
+          { label: "LEGO Map of Savannah Historic District", href: "lego/lego_savannah.html" }
+        ]
+      }
+    },
+    {
+      name: "Antarctica",
+      lat: -63.2167,
+      lng: -57.2833,
+      popup: {
+        title: "Antarctica",
+        items: [
+          { label: "LEGO Topographic-Bathymetric Map of Antarctica", href: "lego/lego_antarctica.html" }
         ]
       }
     }
@@ -566,7 +712,7 @@
 
   group.addTo(map);
   var focusBounds = group.getBounds().pad(0.32);
-  var MAX_ZOOM = 7;
+  var MAX_ZOOM = 8;
   var userInteracted = false;
 
   function applyInitialViewport() {
