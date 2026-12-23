@@ -107,11 +107,11 @@
       }
     },
     {
-      name: "San Jose",
-      lat: 37.3382,
-      lng: -121.8863,
+      name: "Santa Clara",
+      lat: 37.3541,
+      lng: -121.9552,
       popup: {
-        title: "San Jose",
+        title: "Santa Clara",
         lines: ["2026"]
       }
     }
