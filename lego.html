@@ -29,7 +29,8 @@
   <!-- Custom styles -->
   <link href=".//css/style.css" rel="stylesheet" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
-  <link rel="shortcut icon" href=".//assets/icon.png" />
+  <link rel="icon" type="image/png" href=".//assets/favicon.png" />
+  <link rel="apple-touch-icon" href=".//assets/apple_touch_icon.png" />
 </head>
 
 <!-- Google tag (gtag.js) -->
@@ -48,8 +49,7 @@
   <!-- Navigation -->
   <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
     <div class="container">
-      <img src=".//assets/icon.png" alt="" aria-hidden="true" height="22px" style="margin-right: 10px" />
-      <a class="navbar-brand js-scroll-trigger" href="./index.html">"CARTOGUOPHY"</a>
+      <a class="navbar-brand js-scroll-trigger" href="./index.html"><img src=".//assets/logo_cartoguophy_white.webp" alt="CartoGuophy" width="189" height="54" style="margin: -8px 0" /></a>
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse"
         data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
         aria-label="Toggle navigation">
@@ -86,25 +86,27 @@
       <div class="row">
         <div class="col-lg-12 text-center">
           <h2 class="section-heading text-uppercase">LEGO Maps</h2>
-          <h3 class="section-subheading text-muted">THE WONDER OF CREATION, MAPPED IN LEGO.</h3>
+          <h3 class="section-subheading text-muted">The wonder of creation, mapped in LEGO.</h3>
         </div>
         <div class="col-lg-8 mx-auto">
           <div class="team-member" id="lego-intro">
-            <img alt="Overview of the LEGO Maps exhibition booth" class="img-fluid round-corner-large" height="810"
+            <p class="text-muted text-center" style="font-size: 0.8em">
+              LEGO&reg; is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site.
+            </p>
+            <img alt="Overview of the LEGO Maps exhibition booth" class="img-fluid round-corner-large" height="1196"
               src="assets/lego_maps_booth.jpg"
               style="width: 100%; height: auto; border-radius: 20px; display: block; margin-bottom: 16px"
               width="2000" />
             <p class="text-muted">
               Since early 2024, I have explored LEGO as a cartographic medium, creating GIS-based topographic and
-              thematic maps through physical builds and digital graphics. The project has been exhibited over 20 times,
+              thematic maps through physical builds and digital graphics. The project has been exhibited about 30 times,
               featured by <a href="https://www.esri.com/about/newsroom/arcuser/designing-lego-maps-brick-by-brick"
                 target="_blank">Esri <i>ArcUser</i></a> and <a
                 href="https://geography.wisc.edu/madgeognews/2026/09/23/lego-maps-bring-geography-to-children-and-communities/"
                 target="_blank">UW–Madison Geography</a>, and collected by institutions including the Library of
               Congress and
               the American Geographical Society Library.
-              <b><a href="assets/LEGOMaps_AtlasGuo.pdf" download>Download the document</a></b> for the full exhibition record
-              and photo gallery.
+              <b><a href="#lego-exhibitions">View the photo gallery</a></b> for the full exhibition record.
             </p>
           </div>
           <div class="skills col-lg-12 text-center">
@@ -1754,7 +1756,24 @@
               </div>
               <p class="text-muted text-center" style="margin-top: 10px; margin-bottom: 18px;">Places in my LEGO maps
               </p>
+            </div>
+          </div>
+        </div>
 
+        <!-- Exhibition record gallery, wider than the text column -->
+        <div class="row">
+          <div class="col-lg-12 text-center subsection" id="lego-exhibitions" style="margin-top: 60px; margin-bottom: 30px">
+            <a href="assets/lego_exhibition_gallery.jpg" target="_blank">
+              <img class="img-fluid" src="assets/lego_exhibition_gallery.jpg" width="3058" height="2505"
+                style="width: 100%; height: auto; border: 0; border-radius: 0"
+                alt="Photo gallery of 30 LEGO map exhibitions and collections, each labeled with its venue and city" />
+            </a>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-8 mx-auto">
+            <div class="modal-body" style="padding-top: 0">
               <p id="lego-outro">
                 Thanks for following along! My LEGO mapping journey began with a simple question: how far could LEGO
                 bricks be pushed as a medium for cartography? Before 2024, I had never seriously considered LEGO for

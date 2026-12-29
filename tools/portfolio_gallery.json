@@ -1,0 +1,2526 @@
+[
+  {
+    "id": "map_01",
+    "slug": "lego_texas",
+    "href": "lego/lego_texas.html",
+    "title": "LEGO Topographic Map of Texas",
+    "target": "_blank",
+    "points": [
+      [
+        309,
+        374
+      ],
+      [
+        164,
+        427
+      ],
+      [
+        45,
+        328
+      ],
+      [
+        72,
+        175
+      ],
+      [
+        218,
+        122
+      ],
+      [
+        336,
+        222
+      ]
+    ]
+  },
+  {
+    "id": "map_02",
+    "slug": "collage_typography",
+    "href": "maps/collage_typography.html",
+    "title": "Collage of Antique World Map with Typography",
+    "target": "_blank",
+    "points": [
+      [
+        596,
+        425
+      ],
+      [
+        450,
+        478
+      ],
+      [
+        332,
+        378
+      ],
+      [
+        358,
+        226
+      ],
+      [
+        504,
+        173
+      ],
+      [
+        623,
+        272
+      ]
+    ]
+  },
+  {
+    "id": "map_03",
+    "slug": "yosemite",
+    "href": "maps/yosemite.html",
+    "title": "Scenic Yosemite National Park",
+    "target": "_blank",
+    "points": [
+      [
+        783,
+        202
+      ],
+      [
+        637,
+        255
+      ],
+      [
+        519,
+        155
+      ],
+      [
+        545,
+        3
+      ],
+      [
+        553,
+        0
+      ],
+      [
+        751,
+        0
+      ],
+      [
+        810,
+        49
+      ]
+    ]
+  },
+  {
+    "id": "map_04",
+    "slug": "watercolor",
+    "href": "maps/watercolor.html",
+    "title": "Hand-drawn Watercolor Maps with Calligraphy",
+    "target": "_blank",
+    "points": [
+      [
+        1069,
+        253
+      ],
+      [
+        924,
+        306
+      ],
+      [
+        805,
+        206
+      ],
+      [
+        832,
+        53
+      ],
+      [
+        977,
+        0
+      ],
+      [
+        1096,
+        100
+      ]
+    ]
+  },
+  {
+    "id": "map_05",
+    "slug": "historical_hurricane_tracks",
+    "href": "maps/historical_hurricane_tracks.html",
+    "title": "Historical Hurricane Tracks in Contiguous United States",
+    "target": "_blank",
+    "points": [
+      [
+        1356,
+        303
+      ],
+      [
+        1210,
+        356
+      ],
+      [
+        1091,
+        256
+      ],
+      [
+        1118,
+        104
+      ],
+      [
+        1264,
+        51
+      ],
+      [
+        1383,
+        150
+      ]
+    ]
+  },
+  {
+    "id": "map_06",
+    "slug": "pokemon",
+    "href": "lego/pokemon.html",
+    "title": "Pokémon Kanto Region Map",
+    "target": "_blank",
+    "points": [
+      [
+        1642,
+        354
+      ],
+      [
+        1497,
+        407
+      ],
+      [
+        1378,
+        307
+      ],
+      [
+        1405,
+        154
+      ],
+      [
+        1550,
+        101
+      ],
+      [
+        1669,
+        201
+      ]
+    ]
+  },
+  {
+    "id": "map_07",
+    "slug": "biking",
+    "href": "maps/biking.html",
+    "title": "Mapping My Biking Journey with Distance of Distinct Traveled Paths",
+    "target": "_blank",
+    "points": [
+      [
+        1929,
+        404
+      ],
+      [
+        1783,
+        457
+      ],
+      [
+        1664,
+        358
+      ],
+      [
+        1691,
+        205
+      ],
+      [
+        1837,
+        152
+      ],
+      [
+        1956,
+        252
+      ]
+    ]
+  },
+  {
+    "id": "map_08",
+    "slug": "athens",
+    "href": "maps/athens.html",
+    "title": "Bilingual Map of Athens (GA) and Vicinity",
+    "target": "_blank",
+    "points": [
+      [
+        2116,
+        181
+      ],
+      [
+        1970,
+        234
+      ],
+      [
+        1851,
+        135
+      ],
+      [
+        1875,
+        0
+      ],
+      [
+        2108,
+        0
+      ],
+      [
+        2142,
+        29
+      ]
+    ]
+  },
+  {
+    "id": "map_09",
+    "slug": "grandfather_memorial",
+    "href": "maps/grandfather_memorial.html",
+    "title": "Map of Lifetime Footprint in Memory of My Grandfather",
+    "target": "_blank",
+    "points": [
+      [
+        2402,
+        232
+      ],
+      [
+        2257,
+        285
+      ],
+      [
+        2138,
+        185
+      ],
+      [
+        2165,
+        33
+      ],
+      [
+        2254,
+        0
+      ],
+      [
+        2335,
+        0
+      ],
+      [
+        2429,
+        79
+      ]
+    ]
+  },
+  {
+    "id": "map_10",
+    "slug": "lego_conus",
+    "href": "lego/lego_conus.html",
+    "title": "LEGO Maps of Contiguous U.S.",
+    "target": "_blank",
+    "points": [
+      [
+        2689,
+        282
+      ],
+      [
+        2543,
+        335
+      ],
+      [
+        2424,
+        236
+      ],
+      [
+        2451,
+        83
+      ],
+      [
+        2597,
+        30
+      ],
+      [
+        2715,
+        130
+      ]
+    ]
+  },
+  {
+    "id": "map_11",
+    "slug": "home_metro_map",
+    "href": "maps/home_metro_map.html",
+    "title": "Transit Map Style \"Home Metro Map\"",
+    "target": "_blank",
+    "points": [
+      [
+        2975,
+        333
+      ],
+      [
+        2829,
+        386
+      ],
+      [
+        2711,
+        286
+      ],
+      [
+        2738,
+        134
+      ],
+      [
+        2883,
+        81
+      ],
+      [
+        3002,
+        180
+      ]
+    ]
+  },
+  {
+    "id": "map_12",
+    "slug": "sysu",
+    "href": "maps/sysu.html",
+    "title": "Sun Yat-sen University Centenary Memorial Map",
+    "target": "_blank",
+    "points": [
+      [
+        409,
+        648
+      ],
+      [
+        263,
+        701
+      ],
+      [
+        145,
+        601
+      ],
+      [
+        171,
+        449
+      ],
+      [
+        317,
+        396
+      ],
+      [
+        436,
+        495
+      ]
+    ]
+  },
+  {
+    "id": "map_13",
+    "slug": "footprint",
+    "href": "maps/footprint.html",
+    "title": "Our Spatial Memories of the United States",
+    "target": "_blank",
+    "points": [
+      [
+        695,
+        698
+      ],
+      [
+        550,
+        751
+      ],
+      [
+        431,
+        652
+      ],
+      [
+        458,
+        499
+      ],
+      [
+        603,
+        446
+      ],
+      [
+        722,
+        546
+      ]
+    ]
+  },
+  {
+    "id": "map_14",
+    "slug": "watercolor",
+    "href": "maps/watercolor.html",
+    "title": "Hand-drawn Watercolor Maps with Calligraphy",
+    "target": "_blank",
+    "points": [
+      [
+        882,
+        475
+      ],
+      [
+        737,
+        528
+      ],
+      [
+        618,
+        429
+      ],
+      [
+        645,
+        276
+      ],
+      [
+        790,
+        223
+      ],
+      [
+        909,
+        323
+      ]
+    ]
+  },
+  {
+    "id": "map_15",
+    "slug": "lego_arizona",
+    "href": "lego/lego_arizona.html",
+    "title": "Physical Geography of Arizona in LEGO Style",
+    "target": "_blank",
+    "points": [
+      [
+        1169,
+        526
+      ],
+      [
+        1023,
+        579
+      ],
+      [
+        905,
+        479
+      ],
+      [
+        931,
+        327
+      ],
+      [
+        1077,
+        274
+      ],
+      [
+        1196,
+        373
+      ]
+    ]
+  },
+  {
+    "id": "map_16",
+    "slug": "hurricane_helene",
+    "href": "maps/hurricane_helene.html",
+    "title": "Identifying Places with Power Outages after Hurricane Helene",
+    "target": "_blank",
+    "points": [
+      [
+        1455,
+        576
+      ],
+      [
+        1310,
+        629
+      ],
+      [
+        1191,
+        530
+      ],
+      [
+        1218,
+        377
+      ],
+      [
+        1363,
+        324
+      ],
+      [
+        1482,
+        424
+      ]
+    ]
+  },
+  {
+    "id": "map_17",
+    "slug": "lego_heart_map",
+    "href": "lego/lego_heart_map.html",
+    "title": "LEGO Heart-Shape World Map in Werner Projection",
+    "target": "_blank",
+    "points": [
+      [
+        1742,
+        627
+      ],
+      [
+        1596,
+        680
+      ],
+      [
+        1477,
+        580
+      ],
+      [
+        1504,
+        428
+      ],
+      [
+        1650,
+        375
+      ],
+      [
+        1769,
+        474
+      ]
+    ]
+  },
+  {
+    "id": "map_18",
+    "slug": "laser_cut_wisconsin",
+    "href": "maps/laser_cut_wisconsin.html",
+    "title": "Laser Cut Wisconsin Map",
+    "target": "_blank",
+    "points": [
+      [
+        2028,
+        677
+      ],
+      [
+        1883,
+        730
+      ],
+      [
+        1764,
+        631
+      ],
+      [
+        1791,
+        478
+      ],
+      [
+        1936,
+        425
+      ],
+      [
+        2055,
+        525
+      ]
+    ]
+  },
+  {
+    "id": "map_19",
+    "slug": "lego_apple",
+    "href": "lego/lego_apple.html",
+    "title": "Apple-Themed Topographic Map of California",
+    "target": "_blank",
+    "points": [
+      [
+        2215,
+        455
+      ],
+      [
+        2070,
+        508
+      ],
+      [
+        1951,
+        408
+      ],
+      [
+        1978,
+        255
+      ],
+      [
+        2123,
+        202
+      ],
+      [
+        2242,
+        302
+      ]
+    ]
+  },
+  {
+    "id": "map_20",
+    "slug": "covid_trajectory",
+    "href": "maps/covid_trajectory.html",
+    "title": "Mapping Twitter User Trajectories During COVID-19",
+    "target": "_blank",
+    "points": [
+      [
+        2502,
+        505
+      ],
+      [
+        2356,
+        558
+      ],
+      [
+        2237,
+        459
+      ],
+      [
+        2264,
+        306
+      ],
+      [
+        2410,
+        253
+      ],
+      [
+        2528,
+        353
+      ]
+    ]
+  },
+  {
+    "id": "map_21",
+    "slug": "lava_flood",
+    "href": "maps/lava_flood.html",
+    "title": "Floods of Lava in Washington (Watercolor)",
+    "target": "_blank",
+    "points": [
+      [
+        2788,
+        556
+      ],
+      [
+        2642,
+        609
+      ],
+      [
+        2524,
+        509
+      ],
+      [
+        2551,
+        356
+      ],
+      [
+        2696,
+        303
+      ],
+      [
+        2815,
+        403
+      ]
+    ]
+  },
+  {
+    "id": "map_22",
+    "slug": "lego_baygeo",
+    "href": "lego/lego_baygeo.html",
+    "title": "Mapping BayGeo Membership in LEGO Style",
+    "target": "_blank",
+    "points": [
+      [
+        3072,
+        607
+      ],
+      [
+        2929,
+        659
+      ],
+      [
+        2810,
+        560
+      ],
+      [
+        2837,
+        407
+      ],
+      [
+        2983,
+        354
+      ],
+      [
+        3072,
+        429
+      ]
+    ]
+  },
+  {
+    "id": "map_23",
+    "slug": "lego_apple_maps",
+    "href": "lego/lego_apple_maps.html",
+    "title": "LEGO Apple Maps Icon",
+    "target": "_blank",
+    "points": [
+      [
+        222,
+        871
+      ],
+      [
+        76,
+        924
+      ],
+      [
+        0,
+        859
+      ],
+      [
+        0,
+        666
+      ],
+      [
+        130,
+        618
+      ],
+      [
+        249,
+        718
+      ]
+    ]
+  },
+  {
+    "id": "map_24",
+    "slug": "uw_campus_tour",
+    "href": "maps/uw_campus_tour.html",
+    "title": "\"Early Chinese Badgers in Madison\" Campus Tour Map",
+    "target": "_blank",
+    "points": [
+      [
+        508,
+        921
+      ],
+      [
+        363,
+        974
+      ],
+      [
+        244,
+        874
+      ],
+      [
+        271,
+        722
+      ],
+      [
+        417,
+        669
+      ],
+      [
+        535,
+        768
+      ]
+    ]
+  },
+  {
+    "id": "map_25",
+    "slug": "lego_great_lakes",
+    "href": "lego/lego_great_lakes.html",
+    "title": "LEGO Bathymetric Map of the Great Lakes",
+    "target": "_blank",
+    "points": [
+      [
+        795,
+        972
+      ],
+      [
+        649,
+        1025
+      ],
+      [
+        531,
+        925
+      ],
+      [
+        557,
+        772
+      ],
+      [
+        703,
+        719
+      ],
+      [
+        822,
+        819
+      ]
+    ]
+  },
+  {
+    "id": "map_26",
+    "slug": "shawano_railroad",
+    "href": "maps/shawano_railroad.html",
+    "title": "Historic Railroads in Menominee and Shawano Counties, WI",
+    "target": "_blank",
+    "points": [
+      [
+        982,
+        749
+      ],
+      [
+        836,
+        802
+      ],
+      [
+        718,
+        702
+      ],
+      [
+        744,
+        550
+      ],
+      [
+        890,
+        497
+      ],
+      [
+        1009,
+        596
+      ]
+    ]
+  },
+  {
+    "id": "map_27",
+    "slug": "global_climate",
+    "href": "maps/global_climate.html",
+    "title": "Global Climate Patterns",
+    "target": "_blank",
+    "points": [
+      [
+        1268,
+        799
+      ],
+      [
+        1123,
+        852
+      ],
+      [
+        1004,
+        753
+      ],
+      [
+        1031,
+        600
+      ],
+      [
+        1176,
+        547
+      ],
+      [
+        1295,
+        647
+      ]
+    ]
+  },
+  {
+    "id": "map_28",
+    "slug": "israel_palestine",
+    "href": "maps/israel_palestine.html",
+    "title": "Land Flowing with Milk and Honey",
+    "target": "_blank",
+    "points": [
+      [
+        1555,
+        850
+      ],
+      [
+        1409,
+        903
+      ],
+      [
+        1290,
+        803
+      ],
+      [
+        1317,
+        651
+      ],
+      [
+        1463,
+        598
+      ],
+      [
+        1582,
+        697
+      ]
+    ]
+  },
+  {
+    "id": "map_29",
+    "slug": "us_rising_hazard",
+    "href": "maps/us_rising_hazard.html",
+    "title": "United States of Rising Hazards",
+    "target": "_blank",
+    "points": [
+      [
+        1841,
+        900
+      ],
+      [
+        1696,
+        953
+      ],
+      [
+        1577,
+        854
+      ],
+      [
+        1604,
+        701
+      ],
+      [
+        1749,
+        648
+      ],
+      [
+        1868,
+        748
+      ]
+    ]
+  },
+  {
+    "id": "map_30",
+    "slug": "irish_trad_music",
+    "href": "maps/irish_trad_music.html",
+    "title": "Atlas of Irish Traditional Music",
+    "target": "_blank",
+    "points": [
+      [
+        2128,
+        951
+      ],
+      [
+        1982,
+        1004
+      ],
+      [
+        1863,
+        904
+      ],
+      [
+        1890,
+        752
+      ],
+      [
+        2036,
+        699
+      ],
+      [
+        2154,
+        798
+      ]
+    ]
+  },
+  {
+    "id": "map_31",
+    "slug": "multihazard_quilt",
+    "href": "maps/multihazard_quilt.html",
+    "title": "Multi-Hazard Map Quilt for NACIS 2025",
+    "target": "_blank",
+    "points": [
+      [
+        2315,
+        728
+      ],
+      [
+        2169,
+        781
+      ],
+      [
+        2050,
+        681
+      ],
+      [
+        2077,
+        529
+      ],
+      [
+        2223,
+        476
+      ],
+      [
+        2341,
+        575
+      ]
+    ]
+  },
+  {
+    "id": "map_32",
+    "slug": "lego_quilt",
+    "href": "lego/lego_quilt.html",
+    "title": "LEGO Style Map Quilt for NACIS 2024",
+    "target": "_blank",
+    "points": [
+      [
+        2601,
+        778
+      ],
+      [
+        2456,
+        831
+      ],
+      [
+        2337,
+        732
+      ],
+      [
+        2364,
+        579
+      ],
+      [
+        2509,
+        526
+      ],
+      [
+        2628,
+        626
+      ]
+    ]
+  },
+  {
+    "id": "map_33",
+    "slug": "news_local",
+    "href": "maps/news_local.html",
+    "title": "Map Series of Local News (Madison Area)",
+    "target": "_blank",
+    "points": [
+      [
+        2888,
+        829
+      ],
+      [
+        2742,
+        882
+      ],
+      [
+        2623,
+        782
+      ],
+      [
+        2650,
+        630
+      ],
+      [
+        2796,
+        577
+      ],
+      [
+        2914,
+        676
+      ]
+    ]
+  },
+  {
+    "id": "map_34",
+    "slug": "us_low_poly",
+    "href": "maps/us_low_poly.html",
+    "title": "Low-Poly Style Graphic of Lower 48 States of the U.S.",
+    "target": "_blank",
+    "points": [
+      [
+        321,
+        1144
+      ],
+      [
+        176,
+        1197
+      ],
+      [
+        57,
+        1097
+      ],
+      [
+        84,
+        945
+      ],
+      [
+        230,
+        892
+      ],
+      [
+        348,
+        991
+      ]
+    ]
+  },
+  {
+    "id": "map_35",
+    "slug": "eclipse_2024",
+    "href": "maps/eclipse_2024.html",
+    "title": "Great North American Eclipse on 4.8.2024",
+    "target": "_blank",
+    "points": [
+      [
+        608,
+        1194
+      ],
+      [
+        462,
+        1247
+      ],
+      [
+        344,
+        1148
+      ],
+      [
+        370,
+        995
+      ],
+      [
+        516,
+        942
+      ],
+      [
+        635,
+        1042
+      ]
+    ]
+  },
+  {
+    "id": "map_36",
+    "slug": "taiwan",
+    "href": "maps/taiwan.html",
+    "title": "Trilingual Map of Taiwan, “Scenic Formosa Island”",
+    "target": "_blank",
+    "points": [
+      [
+        894,
+        1245
+      ],
+      [
+        749,
+        1298
+      ],
+      [
+        630,
+        1198
+      ],
+      [
+        657,
+        1046
+      ],
+      [
+        802,
+        993
+      ],
+      [
+        921,
+        1092
+      ]
+    ]
+  },
+  {
+    "id": "map_37",
+    "slug": "ginkgo_north_america",
+    "href": "maps/ginkgo_north_america.html",
+    "title": "Ginkgo Painting of North America",
+    "target": "_blank",
+    "points": [
+      [
+        1081,
+        1022
+      ],
+      [
+        936,
+        1075
+      ],
+      [
+        817,
+        975
+      ],
+      [
+        844,
+        823
+      ],
+      [
+        989,
+        770
+      ],
+      [
+        1108,
+        870
+      ]
+    ]
+  },
+  {
+    "id": "map_38",
+    "slug": "us_natural_disaster",
+    "href": "maps/us_natural_disaster.html",
+    "title": "United States of Natural Disasters",
+    "target": "_blank",
+    "points": [
+      [
+        1368,
+        1073
+      ],
+      [
+        1222,
+        1126
+      ],
+      [
+        1103,
+        1026
+      ],
+      [
+        1130,
+        873
+      ],
+      [
+        1276,
+        820
+      ],
+      [
+        1395,
+        920
+      ]
+    ]
+  },
+  {
+    "id": "map_39",
+    "slug": "historical_hurricanes",
+    "href": "maps/historical_hurricanes.html",
+    "title": "Visualizing Historical Hurricanes in Contiguous U.S.",
+    "target": "_blank",
+    "points": [
+      [
+        1941,
+        1174
+      ],
+      [
+        1795,
+        1227
+      ],
+      [
+        1676,
+        1127
+      ],
+      [
+        1703,
+        974
+      ],
+      [
+        1849,
+        921
+      ],
+      [
+        1968,
+        1021
+      ]
+    ]
+  },
+  {
+    "id": "map_40",
+    "slug": "",
+    "href": "",
+    "title": "",
+    "target": "_blank",
+    "points": [
+      [
+        2227,
+        1224
+      ],
+      [
+        2082,
+        1277
+      ],
+      [
+        1963,
+        1178
+      ],
+      [
+        1990,
+        1025
+      ],
+      [
+        2135,
+        972
+      ],
+      [
+        2254,
+        1072
+      ]
+    ]
+  },
+  {
+    "id": "map_41",
+    "slug": "bike_madison",
+    "href": "maps/bike_madison.html",
+    "title": "Unlock Madison by Bike",
+    "target": "_blank",
+    "points": [
+      [
+        2414,
+        1001
+      ],
+      [
+        2269,
+        1054
+      ],
+      [
+        2150,
+        955
+      ],
+      [
+        2177,
+        802
+      ],
+      [
+        2322,
+        749
+      ],
+      [
+        2441,
+        849
+      ]
+    ]
+  },
+  {
+    "id": "map_42",
+    "slug": "climate_visualized",
+    "href": "maps/climate_visualized.html",
+    "title": "Climate Visualized",
+    "target": "_blank",
+    "points": [
+      [
+        2701,
+        1052
+      ],
+      [
+        2555,
+        1105
+      ],
+      [
+        2436,
+        1005
+      ],
+      [
+        2463,
+        853
+      ],
+      [
+        2609,
+        800
+      ],
+      [
+        2727,
+        899
+      ]
+    ]
+  },
+  {
+    "id": "map_43",
+    "slug": "lego_st_patricks",
+    "href": "lego/lego_st_patricks.html",
+    "title": "LEGO Ireland Map in Theme of St. Patrick's Day",
+    "target": "_blank",
+    "points": [
+      [
+        2987,
+        1102
+      ],
+      [
+        2841,
+        1155
+      ],
+      [
+        2723,
+        1056
+      ],
+      [
+        2750,
+        903
+      ],
+      [
+        2895,
+        850
+      ],
+      [
+        3014,
+        950
+      ]
+    ]
+  },
+  {
+    "id": "map_44",
+    "slug": "lego_antarctica",
+    "href": "lego/lego_antarctica.html",
+    "title": "LEGO Topographic-Bathymetric Map of Antarctica",
+    "target": "_blank",
+    "points": [
+      [
+        421,
+        1417
+      ],
+      [
+        275,
+        1470
+      ],
+      [
+        157,
+        1371
+      ],
+      [
+        183,
+        1218
+      ],
+      [
+        329,
+        1165
+      ],
+      [
+        448,
+        1265
+      ]
+    ]
+  },
+  {
+    "id": "map_45",
+    "slug": "seal_carving",
+    "href": "maps/seal_carving.html",
+    "title": "Map-making in Seal-Carving Calligraphy",
+    "target": "_blank",
+    "points": [
+      [
+        707,
+        1468
+      ],
+      [
+        562,
+        1521
+      ],
+      [
+        443,
+        1421
+      ],
+      [
+        470,
+        1269
+      ],
+      [
+        615,
+        1216
+      ],
+      [
+        734,
+        1315
+      ]
+    ]
+  },
+  {
+    "id": "map_46",
+    "slug": "lego_colorado",
+    "href": "lego/lego_colorado.html",
+    "title": "LEGO Topographic Map of Colorado",
+    "target": "_blank",
+    "points": [
+      [
+        994,
+        1518
+      ],
+      [
+        848,
+        1571
+      ],
+      [
+        730,
+        1472
+      ],
+      [
+        756,
+        1319
+      ],
+      [
+        902,
+        1266
+      ],
+      [
+        1021,
+        1366
+      ]
+    ]
+  },
+  {
+    "id": "map_47",
+    "slug": "lego_moon",
+    "href": "lego/lego_moon.html",
+    "title": "LEGO Moon Map",
+    "target": "_blank",
+    "points": [
+      [
+        1181,
+        1295
+      ],
+      [
+        1035,
+        1348
+      ],
+      [
+        917,
+        1249
+      ],
+      [
+        943,
+        1096
+      ],
+      [
+        1089,
+        1043
+      ],
+      [
+        1208,
+        1143
+      ]
+    ]
+  },
+  {
+    "id": "map_48",
+    "slug": "koppen",
+    "href": "maps/koppen.html",
+    "title": "Köppen Climates Visualized",
+    "target": "_blank",
+    "points": [
+      [
+        1467,
+        1346
+      ],
+      [
+        1322,
+        1399
+      ],
+      [
+        1203,
+        1299
+      ],
+      [
+        1230,
+        1147
+      ],
+      [
+        1375,
+        1094
+      ],
+      [
+        1494,
+        1193
+      ]
+    ]
+  },
+  {
+    "id": "map_49",
+    "slug": "bike_athens",
+    "href": "maps/bike_athens.html",
+    "title": "Cyclist Survival Map of Athens (Georgia)",
+    "target": "_blank",
+    "points": [
+      [
+        1754,
+        1396
+      ],
+      [
+        1608,
+        1449
+      ],
+      [
+        1489,
+        1350
+      ],
+      [
+        1516,
+        1197
+      ],
+      [
+        1662,
+        1144
+      ],
+      [
+        1781,
+        1244
+      ]
+    ]
+  },
+  {
+    "id": "map_50",
+    "slug": "us_blooming_risk",
+    "href": "maps/us_blooming_risk.html",
+    "title": "United States of Blooming Risks",
+    "target": "_blank",
+    "points": [
+      [
+        2040,
+        1447
+      ],
+      [
+        1895,
+        1500
+      ],
+      [
+        1776,
+        1400
+      ],
+      [
+        1803,
+        1248
+      ],
+      [
+        1948,
+        1195
+      ],
+      [
+        2067,
+        1294
+      ]
+    ]
+  },
+  {
+    "id": "map_51",
+    "slug": "winter_storm_outage",
+    "href": "maps/winter_storm_outage.html",
+    "title": "Visualization of U.S. Power Outage after the 2026 Winter Storm",
+    "target": "_blank",
+    "points": [
+      [
+        2327,
+        1497
+      ],
+      [
+        2181,
+        1550
+      ],
+      [
+        2062,
+        1451
+      ],
+      [
+        2089,
+        1298
+      ],
+      [
+        2235,
+        1245
+      ],
+      [
+        2353,
+        1345
+      ]
+    ]
+  },
+  {
+    "id": "map_52",
+    "slug": "lego_new_zealand",
+    "href": "lego/lego_new_zealand.html",
+    "title": "Physical Geography of New Zealand in LEGO Style",
+    "target": "_blank",
+    "points": [
+      [
+        2514,
+        1275
+      ],
+      [
+        2368,
+        1328
+      ],
+      [
+        2249,
+        1228
+      ],
+      [
+        2276,
+        1076
+      ],
+      [
+        2422,
+        1023
+      ],
+      [
+        2540,
+        1122
+      ]
+    ]
+  },
+  {
+    "id": "map_53",
+    "slug": "ginkgo_hemispheres",
+    "href": "maps/ginkgo_hemispheres.html",
+    "title": "Ginkgo Painting of World Map in Hemispheres",
+    "target": "_blank",
+    "points": [
+      [
+        2800,
+        1325
+      ],
+      [
+        2654,
+        1378
+      ],
+      [
+        2536,
+        1279
+      ],
+      [
+        2563,
+        1126
+      ],
+      [
+        2708,
+        1073
+      ],
+      [
+        2827,
+        1173
+      ]
+    ]
+  },
+  {
+    "id": "map_54",
+    "slug": "bike_bay_area",
+    "href": "maps/bike_bay_area.html",
+    "title": "My Summer 2025 On Two Wheels",
+    "target": "_blank",
+    "points": [
+      [
+        3072,
+        1381
+      ],
+      [
+        2941,
+        1429
+      ],
+      [
+        2822,
+        1329
+      ],
+      [
+        2849,
+        1177
+      ],
+      [
+        2995,
+        1124
+      ],
+      [
+        3072,
+        1188
+      ]
+    ]
+  },
+  {
+    "id": "map_55",
+    "slug": "wi_ga_roadtrip",
+    "href": "maps/wi_ga_roadtrip.html",
+    "title": "\"When Badger Meets Bulldog\"",
+    "target": "_blank",
+    "points": [
+      [
+        234,
+        1640
+      ],
+      [
+        88,
+        1693
+      ],
+      [
+        0,
+        1619
+      ],
+      [
+        0,
+        1440
+      ],
+      [
+        142,
+        1388
+      ],
+      [
+        261,
+        1487
+      ]
+    ]
+  },
+  {
+    "id": "map_56",
+    "slug": "stereoscopic",
+    "href": "maps/stereoscopic.html",
+    "title": "3D Stereoscopic Maps of Globe",
+    "target": "_blank",
+    "points": [
+      [
+        520,
+        1691
+      ],
+      [
+        375,
+        1744
+      ],
+      [
+        256,
+        1644
+      ],
+      [
+        283,
+        1491
+      ],
+      [
+        429,
+        1438
+      ],
+      [
+        547,
+        1538
+      ]
+    ]
+  },
+  {
+    "id": "map_57",
+    "slug": "covid_dashboard",
+    "href": "maps/covid_dashboard.html",
+    "title": "Madison Area and Wisconsin Covid Pandemic Dashboards",
+    "target": "_blank",
+    "points": [
+      [
+        807,
+        1741
+      ],
+      [
+        661,
+        1794
+      ],
+      [
+        543,
+        1695
+      ],
+      [
+        569,
+        1542
+      ],
+      [
+        715,
+        1489
+      ],
+      [
+        834,
+        1589
+      ]
+    ]
+  },
+  {
+    "id": "map_58",
+    "slug": "revealing_hurricane_harvey",
+    "href": "maps/revealing_hurricane_harvey.html",
+    "title": "Revealing Hurricane Harvey 2017",
+    "target": "_blank",
+    "points": [
+      [
+        1093,
+        1792
+      ],
+      [
+        948,
+        1845
+      ],
+      [
+        829,
+        1745
+      ],
+      [
+        856,
+        1592
+      ],
+      [
+        1001,
+        1539
+      ],
+      [
+        1120,
+        1639
+      ]
+    ]
+  },
+  {
+    "id": "map_59",
+    "slug": "hoop_art_wi",
+    "href": "maps/hoop_art_wi.html",
+    "title": "Acrylic Painting of Wisconsin Topography on Hoop Art Canvas",
+    "target": "_blank",
+    "points": [
+      [
+        1280,
+        1569
+      ],
+      [
+        1135,
+        1622
+      ],
+      [
+        1016,
+        1522
+      ],
+      [
+        1043,
+        1370
+      ],
+      [
+        1188,
+        1317
+      ],
+      [
+        1307,
+        1416
+      ]
+    ]
+  },
+  {
+    "id": "map_60",
+    "slug": "zibo",
+    "href": "maps/zibo.html",
+    "title": "Zibo Map of Culture and Tourism",
+    "target": "_blank",
+    "points": [
+      [
+        1567,
+        1619
+      ],
+      [
+        1421,
+        1672
+      ],
+      [
+        1302,
+        1573
+      ],
+      [
+        1329,
+        1420
+      ],
+      [
+        1475,
+        1367
+      ],
+      [
+        1594,
+        1467
+      ]
+    ]
+  },
+  {
+    "id": "map_61",
+    "slug": "lego_madison_brt",
+    "href": "lego/lego_madison_brt.html",
+    "title": "LEGO Madison BRT Map",
+    "target": "_blank",
+    "points": [
+      [
+        1853,
+        1670
+      ],
+      [
+        1708,
+        1723
+      ],
+      [
+        1589,
+        1623
+      ],
+      [
+        1616,
+        1471
+      ],
+      [
+        1761,
+        1418
+      ],
+      [
+        1880,
+        1517
+      ]
+    ]
+  },
+  {
+    "id": "map_62",
+    "slug": "",
+    "href": "",
+    "title": "",
+    "target": "_blank",
+    "points": [
+      [
+        2140,
+        1720
+      ],
+      [
+        1994,
+        1773
+      ],
+      [
+        1875,
+        1674
+      ],
+      [
+        1902,
+        1521
+      ],
+      [
+        2048,
+        1468
+      ],
+      [
+        2166,
+        1568
+      ]
+    ]
+  },
+  {
+    "id": "map_63",
+    "slug": "lego_north_america",
+    "href": "lego/lego_north_america.html",
+    "title": "LEGO Topographic Map of North America",
+    "target": "_blank",
+    "points": [
+      [
+        2426,
+        1771
+      ],
+      [
+        2281,
+        1824
+      ],
+      [
+        2162,
+        1724
+      ],
+      [
+        2189,
+        1572
+      ],
+      [
+        2334,
+        1519
+      ],
+      [
+        2453,
+        1618
+      ]
+    ]
+  },
+  {
+    "id": "map_64",
+    "slug": "harry_potter",
+    "href": "maps/harry_potter.html",
+    "title": "Harry Potter Themed Web Map",
+    "target": "_blank",
+    "points": [
+      [
+        2613,
+        1548
+      ],
+      [
+        2468,
+        1601
+      ],
+      [
+        2349,
+        1501
+      ],
+      [
+        2376,
+        1349
+      ],
+      [
+        2521,
+        1296
+      ],
+      [
+        2640,
+        1395
+      ]
+    ]
+  },
+  {
+    "id": "map_65",
+    "slug": "us_pop_cartogram",
+    "href": "lego/us_pop_cartogram.html",
+    "title": "Gridded Cartogram of U.S. Population",
+    "target": "_blank",
+    "points": [
+      [
+        2900,
+        1598
+      ],
+      [
+        2754,
+        1651
+      ],
+      [
+        2635,
+        1552
+      ],
+      [
+        2662,
+        1399
+      ],
+      [
+        2808,
+        1346
+      ],
+      [
+        2926,
+        1446
+      ]
+    ]
+  },
+  {
+    "id": "map_66",
+    "slug": "lego_british_isles",
+    "href": "lego/lego_british_isles.html",
+    "title": "LEGO Topographic Map of the British Isles",
+    "target": "_blank",
+    "points": [
+      [
+        333,
+        1913
+      ],
+      [
+        188,
+        1966
+      ],
+      [
+        69,
+        1867
+      ],
+      [
+        96,
+        1714
+      ],
+      [
+        242,
+        1661
+      ],
+      [
+        360,
+        1761
+      ]
+    ]
+  },
+  {
+    "id": "map_67",
+    "slug": "chicago_christmas_2024",
+    "href": "maps/chicago_christmas_2024.html",
+    "title": "Biking and Walking Tracks During 5-Day Trip at Chicago in 2024 Christmas",
+    "target": "_blank",
+    "points": [
+      [
+        620,
+        1964
+      ],
+      [
+        474,
+        2017
+      ],
+      [
+        356,
+        1917
+      ],
+      [
+        382,
+        1765
+      ],
+      [
+        528,
+        1712
+      ],
+      [
+        647,
+        1811
+      ]
+    ]
+  },
+  {
+    "id": "map_68",
+    "slug": "lego_lawrenceville",
+    "href": "lego/lego_lawrenceville.html",
+    "title": "LEGO Map of Lawrenceville",
+    "target": "_blank",
+    "points": [
+      [
+        906,
+        2014
+      ],
+      [
+        814,
+        2048
+      ],
+      [
+        738,
+        2048
+      ],
+      [
+        642,
+        1968
+      ],
+      [
+        669,
+        1815
+      ],
+      [
+        814,
+        1762
+      ],
+      [
+        933,
+        1862
+      ]
+    ]
+  },
+  {
+    "id": "map_69",
+    "slug": "watercolor",
+    "href": "maps/watercolor.html",
+    "title": "Hand-drawn Watercolor Maps with Calligraphy",
+    "target": "_blank",
+    "points": [
+      [
+        964,
+        2048
+      ],
+      [
+        929,
+        2018
+      ],
+      [
+        955,
+        1866
+      ],
+      [
+        1101,
+        1813
+      ],
+      [
+        1220,
+        1912
+      ],
+      [
+        1196,
+        2048
+      ]
+    ]
+  },
+  {
+    "id": "map_70",
+    "slug": "lego_missouri",
+    "href": "lego/lego_missouri.html",
+    "title": "LEGO Topographic Map of Missouri",
+    "target": "_blank",
+    "points": [
+      [
+        1380,
+        1842
+      ],
+      [
+        1234,
+        1895
+      ],
+      [
+        1115,
+        1796
+      ],
+      [
+        1142,
+        1643
+      ],
+      [
+        1288,
+        1590
+      ],
+      [
+        1407,
+        1690
+      ]
+    ]
+  },
+  {
+    "id": "map_71",
+    "slug": "lego_election_2024",
+    "href": "lego/lego_election_2024.html",
+    "title": "LEGO Cartogram of U.S. Presidential Election 2024",
+    "target": "_blank",
+    "points": [
+      [
+        1666,
+        1893
+      ],
+      [
+        1521,
+        1946
+      ],
+      [
+        1402,
+        1846
+      ],
+      [
+        1429,
+        1694
+      ],
+      [
+        1574,
+        1641
+      ],
+      [
+        1693,
+        1740
+      ]
+    ]
+  },
+  {
+    "id": "map_72",
+    "slug": "watercolor",
+    "href": "maps/watercolor.html",
+    "title": "Hand-drawn Watercolor Maps with Calligraphy",
+    "target": "_blank",
+    "points": [
+      [
+        1953,
+        1943
+      ],
+      [
+        1807,
+        1996
+      ],
+      [
+        1688,
+        1897
+      ],
+      [
+        1715,
+        1744
+      ],
+      [
+        1861,
+        1691
+      ],
+      [
+        1980,
+        1791
+      ]
+    ]
+  },
+  {
+    "id": "map_73",
+    "slug": "",
+    "href": "",
+    "title": "",
+    "target": "_blank",
+    "points": [
+      [
+        2239,
+        1994
+      ],
+      [
+        2094,
+        2047
+      ],
+      [
+        1975,
+        1947
+      ],
+      [
+        2002,
+        1795
+      ],
+      [
+        2147,
+        1742
+      ],
+      [
+        2266,
+        1841
+      ]
+    ]
+  },
+  {
+    "id": "map_74",
+    "slug": "uga_sustainability",
+    "href": "maps/uga_sustainability.html",
+    "title": "University of Georgia Campus Map with Safety Rate and Bike Lane Info",
+    "target": "_blank",
+    "points": [
+      [
+        2526,
+        2044
+      ],
+      [
+        2515,
+        2048
+      ],
+      [
+        2321,
+        2048
+      ],
+      [
+        2261,
+        1998
+      ],
+      [
+        2288,
+        1845
+      ],
+      [
+        2434,
+        1792
+      ],
+      [
+        2552,
+        1892
+      ]
+    ]
+  },
+  {
+    "id": "map_75",
+    "slug": "watercolor",
+    "href": "maps/watercolor.html",
+    "title": "Hand-drawn Watercolor Maps with Calligraphy",
+    "target": "_blank",
+    "points": [
+      [
+        2713,
+        1821
+      ],
+      [
+        2567,
+        1874
+      ],
+      [
+        2448,
+        1775
+      ],
+      [
+        2475,
+        1622
+      ],
+      [
+        2621,
+        1569
+      ],
+      [
+        2739,
+        1669
+      ]
+    ]
+  },
+  {
+    "id": "map_76",
+    "slug": "hurricane_helene",
+    "href": "maps/hurricane_helene.html",
+    "title": "Identifying Places with Power Outages after Hurricane Helene",
+    "target": "_blank",
+    "points": [
+      [
+        2999,
+        1872
+      ],
+      [
+        2853,
+        1925
+      ],
+      [
+        2735,
+        1825
+      ],
+      [
+        2762,
+        1673
+      ],
+      [
+        2907,
+        1620
+      ],
+      [
+        3026,
+        1719
+      ]
+    ]
+  }
+]

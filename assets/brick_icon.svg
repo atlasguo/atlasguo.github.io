@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 135">
+  <!-- White outline drawn behind the brick -->
+  <path d="M12 36H25V24Q25 12 37 12H51Q63 12 63 24V36H87V24Q87 12 99 12H113Q125 12 125 24V36H138V123H12Z" fill="#ffffff" stroke="#ffffff" stroke-width="20" stroke-linejoin="round"/>
+  <!-- Studs -->
+  <path d="M25 26V24Q25 12 37 12H51Q63 12 63 24V26ZM87 26V24Q87 12 99 12H113Q125 12 125 24V26Z" fill="#d96f12"/>
+  <path d="M25 26H63V37H25ZM87 26H125V37H87Z" fill="#ffb866"/>
+  <!-- Body -->
+  <path d="M12 36H138V123H12Z" fill="#f58a1f"/>
+  <path d="M12 36H138V41H12Z" fill="#ffb866"/>
+  <path d="M12 118H138V123H12Z" fill="#b8590c"/>
+</svg>
