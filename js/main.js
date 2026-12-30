@@ -359,3 +359,34 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 		// Keep homepage usable even if hotspot initialization fails.
 	});
 })();
+
+// Wrap each line of a map page subtitle so its line breaks can be balanced (see .subtitle-line in style.css)
+document.querySelectorAll('.portfolio-modal .modal-content h5.text-muted').forEach((subtitle) => {
+	if (!Array.from(subtitle.childNodes).some((node) => node.nodeName === 'BR')) {
+		return;
+	}
+
+	const lines = [[]];
+	Array.from(subtitle.childNodes).forEach((node) => {
+		if (node.nodeName === 'BR') {
+			lines.push([]);
+		} else {
+			lines[lines.length - 1].push(node);
+		}
+	});
+
+	subtitle.replaceChildren(...lines.map((nodes) => {
+		const line = document.createElement('span');
+		line.className = 'subtitle-line';
+		line.append(...nodes);
+		if (!line.textContent.trim() && !line.children.length) {
+			line.replaceChildren(document.createElement('br'));
+		}
+		return line;
+	}));
+	// A trailing <br> adds no visible line, so drop its empty wrapper
+	const last = subtitle.lastElementChild;
+	if (last && last.children.length === 1 && last.firstElementChild.nodeName === 'BR') {
+		last.remove();
+	}
+});
