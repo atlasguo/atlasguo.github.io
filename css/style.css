@@ -307,23 +307,6 @@ section h3.section-subheading {
 		padding-right: clamp(18px, 5.2vw, 28px);
 	}
 
-	.hide-on-phone {
-		display: none;
-	}
-
-	.timeline:before {
-		display: none;
-	}
-
-	.timeline {
-		margin-top: -50px;
-		margin-left: -50px;
-	}
-
-	.timeline-inverted {
-		margin-left: -50px;
-	}
-
 	.line-break::after {
 		content: "\A";
 		/* Unicode for line feed */
@@ -2884,6 +2867,86 @@ body:has(> .nav-lighter) .hobby-icon {
 	#filters .filter-tag,
 	#lego-filters .filter-tag {
 		padding: 6px 10px;
+	}
+
+	/* The logo stands beside the heading, and the text runs below both at full width */
+	.timeline:before {
+		display: none;
+	}
+
+	.timeline>li {
+		margin-bottom: 44px;
+	}
+
+	/* These line breaks make room in the wide layout only */
+	.timeline>br,
+	.timeline>li>br {
+		display: none;
+	}
+
+	.timeline>li:last-of-type {
+		margin-bottom: 0;
+		padding-bottom: 0 !important;
+	}
+
+	.timeline>li .timeline-image {
+		top: 0;
+		width: 72px;
+		height: 72px;
+		border-width: 4px;
+	}
+
+	.timeline>li .timeline-panel,
+	.timeline>li.timeline-inverted>.timeline-panel {
+		float: none;
+		padding: 0;
+	}
+
+	.timeline-heading {
+		display: flex;
+		flex-direction: column;
+		justify-content: center;
+		min-height: 72px;
+		margin: 0 0 12px;
+		padding-left: 88px;
+	}
+
+	.timeline .timeline-heading h4 {
+		margin-bottom: 4px;
+	}
+
+	/* The lines of a name break where they fit */
+	.timeline .timeline-heading h4:first-child br {
+		display: none;
+	}
+
+	.timeline .timeline-heading h4 span {
+		white-space: normal !important;
+	}
+
+	.timeline .timeline-heading h4:last-child {
+		margin-bottom: 0;
+	}
+
+	/* The three logos share one row */
+	.lab-logos {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 4%;
+		margin: 4px 0 28px;
+	}
+
+	.lab-logos a {
+		flex: 1 1 0;
+	}
+
+	.lab-logos img {
+		position: static !important;
+		width: 100% !important;
+		height: auto;
+		margin: 0 !important;
+		border: 0;
 	}
 
 	/* One line without the dots */
