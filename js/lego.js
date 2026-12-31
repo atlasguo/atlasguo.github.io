@@ -164,7 +164,7 @@
     attributionControl: false,
     zoomControl: true,
     scrollWheelZoom: true,
-    dragging: true,
+    dragging: !L.Browser.mobile, // on a phone one finger scrolls the page, two fingers move and zoom the map
     tap: false,
     maxBounds: worldBounds,
     maxBoundsViscosity: 1.0,
@@ -630,10 +630,10 @@
   var pointRecords = [];
   var pinnedMarker = null;
   var legoBrickIcon = L.icon({
-    iconUrl: "assets/lego_marker_icon.png",
+    iconUrl: "assets/lego_marker_single.svg?v=6",
     className: "lego-map-marker",
-    iconSize: [18, 12],
-    iconAnchor: [9, 6],
+    iconSize: [11, 13],
+    iconAnchor: [5.5, 6.5],
     popupAnchor: [0, -7]
   });
 
@@ -673,6 +673,7 @@
       autoClose: false,
       closeOnClick: false,
       autoPan: false,
+      maxWidth: map.getSize().x < 512 ? 250 : 300, // 300 is the usual width
       pane: "legoPopupTop"
     });
 
@@ -716,12 +717,37 @@
   var userInteracted = false;
 
   function applyInitialViewport() {
+    map.setMinZoom(0);
+    if (map.getSize().x < 512) {
+      // A phone is narrower than the world at zoom 1: show all places, between two zoom levels
+      map.options.zoomSnap = 0;
+      map.zoomControl.setPosition("bottomleft"); // the boxes open at the top
+      map.fitBounds(group.getBounds(), { animate: false, paddingTopLeft: [14, 40], paddingBottomRight: [14, 40] });
+      map.setMinZoom(map.getZoom());
+      map.setMaxZoom(MAX_ZOOM);
+      return;
+    }
+    map.options.zoomSnap = 1;
+    map.zoomControl.setPosition("topleft");
     map.fitBounds(focusBounds, { animate: false, maxZoom: MAX_ZOOM });
+    var size = map.getSize();
     var fitZoom = map.getZoom();
-    map.setMinZoom(fitZoom);
+    // Go one step closer, or further until the world fills the width of the map
+    var zoom = Math.min(MAX_ZOOM, fitZoom + 1);
+    while (zoom < MAX_ZOOM && 256 * Math.pow(2, zoom + 1) <= size.x) {
+      zoom += 1;
+    }
+    map.setZoom(zoom, { animate: false });
+    map.setMinZoom(zoom); // the first view is also the farthest one
     map.setMaxZoom(MAX_ZOOM);
-    var boostedZoom = Math.min(MAX_ZOOM, map.getZoom() + 1);
-    map.setZoom(boostedZoom, { animate: false });
+
+    // Leave about as much room below the southernmost place (Antarctica) as above the northernmost one
+    var places = group.getBounds();
+    var north = map.project(places.getNorthWest(), zoom).y;
+    var south = map.project(places.getSouthEast(), zoom).y;
+    var room = Math.max(60, size.y - (south - north));
+    var centre = map.project(map.getCenter(), zoom);
+    map.setView(map.unproject(L.point(centre.x, north - room * 0.52 + size.y / 2), zoom), zoom, { animate: false });
   }
 
   function syncMapSize() {
@@ -731,6 +757,11 @@
     }
   }
 
+  // On a phone the names are smaller (see css/style.css)
+  function small() {
+    return map.getSize().x < 512;
+  }
+
   function overlapArea(a, b) {
     var w = Math.max(0, Math.min(a.right, b.right) - Math.max(a.left, b.left));
     var h = Math.max(0, Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top));
@@ -738,8 +769,8 @@
   }
 
   function labelBox(point, name, candidate) {
-    var width = Math.max(50, name.length * 7.1 + 18);
-    var height = 22;
+    var width = small() ? name.length * 4.8 + 6 : Math.max(50, name.length * 7.1 + 18);
+    var height = small() ? 14 : 22;
     var left = point.x;
     var top = point.y;
 
@@ -807,6 +838,7 @@
   }
 
   function layoutLabels() {
+    mapEl.classList.toggle("map-small", small());
     var size = map.getSize();
     var placed = [];
     var sorted = pointRecords.slice().sort(function (a, b) {
@@ -839,7 +871,9 @@
         }
       });
 
-      var hide = !record.priority && bestOverlap > 180;
+      var hide = small()
+        ? bestOverlap > 30 || overflowPenalty(labelBox(point, record.place.name, best), size) > 0
+        : !record.priority && bestOverlap > 180;
       bindLabel(record, best, hide);
       if (!hide) {
         placed.push(labelBox(point, record.place.name, best));
@@ -857,6 +891,27 @@
     markerToClose.closePopup();
   });
   map.on("zoomend moveend", layoutLabels);
+
+  // On a phone the whole world is on the map, so it cannot move aside for an open box: move the box into the map instead
+  function keepPopupInside() {
+    var popup = map._popup;
+    if (!popup || !popup.isOpen() || !popup.getElement()) return;
+    var box = popup.getElement();
+    var tip = box.querySelector(".leaflet-popup-tip-container");
+    box.style.marginLeft = box.style.marginBottom = tip.style.marginLeft = tip.style.visibility = "";
+    if (!small()) return;
+    var at = box.getBoundingClientRect();
+    var frame = mapEl.getBoundingClientRect();
+    var inwards = Math.max(frame.left + 5 - at.left, Math.min(0, frame.right - 5 - at.right));
+    box.style.marginLeft = inwards + "px";
+    tip.style.marginLeft = -20 - inwards + "px";
+    var down = frame.top + 5 - at.top;
+    if (down > 0) {
+      box.style.marginBottom = 20 - down + "px";
+      tip.style.visibility = "hidden";
+    }
+  }
+  map.on("popupopen zoomend moveend", keepPopupInside);
   map.on("movestart zoomstart", function () {
     userInteracted = true;
   });

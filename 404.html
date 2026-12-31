@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=yes" />
-    <meta name="description" content="CARTOGUOPHY - Web Portfolio of Atlas Guo" />
+    <meta name="description" content="CartoGuophy - Web Portfolio of Atlas Guo" />
     <meta name="author" content="Atlas (Chenxiao) Guo" />
     <meta property="og:image" content="https://cartoguophy.com/assets/cartoguophy_og.jpg" />
     <meta property="og:image:width" content="1200" />
@@ -46,7 +46,7 @@
 
 <body id="page-top">
     <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-center nav-lighter" id="mainNav">
         <div class="container">
             <a class="navbar-brand js-scroll-trigger" href="/index.html"><img src="/assets/logo_cartoguophy_white.webp" alt="CartoGuophy" width="189" height="54" style="margin: -8px 0" /></a>
             <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse"
@@ -55,21 +55,20 @@
                 <i class="fas fa-bars"></i>
             </button>
             <div class="collapse navbar-collapse" id="navbarResponsive">
-                <ul class="navbar-nav text-uppercase ml-auto">
-                    <li class="nav-item">
-                        <a class="nav-link js-scroll-trigger" href="/resume.html">Resume</a>
-                    </li>
+                <ul class="navbar-nav text-uppercase">
                     <li class="nav-item">
                         <a class="nav-link js-scroll-trigger" href="/portfolio.html">Portfolio</a>
                     </li>
                     <li class="nav-item">
                         <a class="nav-link js-scroll-trigger" href="/lego.html">LEGO</a>
                     </li>
+                </ul>
+                <ul class="navbar-nav text-uppercase">
                     <li class="nav-item">
-                        <a class="nav-link js-scroll-trigger" href="/vision.html">Vision</a>
+                        <a class="nav-link js-scroll-trigger" href="/resume.html">Resume</a>
                     </li>
                     <li class="nav-item">
-                        <a class="nav-link js-scroll-trigger" href="/connect.html">Connect</a>
+                        <a class="nav-link js-scroll-trigger" href="/about.html">About</a>
                     </li>
                 </ul>
             </div>
@@ -119,13 +118,13 @@
                             </p>
                             <div style="width: 100%; margin: -10px auto 24px;">
                                 <div id="null-island-map"
-                                    style="height: 280px; width: 100%; border: 1px solid #d7dce0; border-radius: 8px;">
+                                    style="height: 280px; width: 100%; border: 1px solid #dbdbdb; border-radius: var(--radius);">
                                 </div>
                             </div>
 
                             <p class="text-muted">
                                 Still lost? No problem! Use the navigation menu above to explore or
-                                <a href="/connect.html">connect with me on social media platforms</a>!
+                                <a href="/about.html#connect">connect with me on social media platforms</a>!
                             </p>
 
                         </div>
@@ -136,8 +135,10 @@
     </div>
 
     <div class="image-container bg-light text-center feedback-section" style="padding: 50px">
-        <h4>MESSAGE ME</h4>
-        <div class="text-muted"><i>Feedback on my maps is greatly appreciated!</i></div>
+        <h4>Feedback Appreciated!</h4>
+        <div class="text-muted">
+            <i>Followed a broken link? Let me know where you found it, and I will fix it.</i>
+        </div>
         <br>
 
         <form action="https://formspree.io/f/mgeggzyk" method="POST">
@@ -257,7 +258,7 @@
                 attributionControl: false,
                 zoomControl: true,
                 scrollWheelZoom: true,
-                dragging: true,
+                dragging: !L.Browser.mobile,
                 maxBounds: worldBounds,
                 maxBoundsViscosity: 1.0
             }).setView([initialCenter.lat, initialCenter.lng], initialZoom);
@@ -271,8 +272,8 @@
 
             L.circleMarker([0, 0], {
                 radius: 6,
-                color: "#4f6321",
-                fillColor: "#829b3f",
+                color: "#5a5a5a",
+                fillColor: "#909090",
                 fillOpacity: 1,
                 weight: 2
             }).addTo(map).bindPopup("Null Island (0, 0)").openPopup();

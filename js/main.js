@@ -40,6 +40,24 @@
 			$("#mainNav").removeClass("navbar-shrink");
 		}
 	};
+	// The top bar moves up with the page until it is as narrow as the fixed bar
+	var slideNavbar = function () {
+		var slide = Math.max(0, Math.min(41, window.scrollY));
+		var bar = document.getElementById("mainNav");
+		bar.style.setProperty("--slide", slide + "px");
+		// Homepage only: the bar appears softly during the first 160 px
+		var part = Math.max(0, Math.min(1, window.scrollY / 160));
+		part = part * part * (3 - 2 * part);
+		if (bar.classList.contains("nav-home") && window.matchMedia("(min-width: 992px)").matches) {
+			bar.style.setProperty("--appear", part.toFixed(3));
+		} else {
+			bar.style.removeProperty("--appear");
+		}
+	};
+	slideNavbar();
+	window.addEventListener('scroll', slideNavbar, { passive: true });
+	window.addEventListener('resize', slideNavbar);
+
 	// Collapse now if page is not at top
 	navbarCollapse();
 	// Update navbar state on scroll and resize
@@ -75,7 +93,7 @@
 })(jQuery); // End of use strict
 
 
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+document.querySelectorAll('a[href^="#"]:not([href="#"])').forEach(anchor => {
 	anchor.addEventListener('click', function (e) {
 		e.preventDefault();
 		document.querySelector(this.getAttribute('href')).scrollIntoView({
@@ -390,3 +408,52 @@ document.querySelectorAll('.portfolio-modal .modal-content h5.text-muted').forEa
 		last.remove();
 	}
 });
+
+// Tell every feedback form which page it was sent from
+document.querySelectorAll('.feedback-section form').forEach((form) => {
+	form.addEventListener('submit', () => {
+		const field = form.querySelector('input[name=fileName]');
+		if (field) {
+			field.value = window.location.href;
+		}
+	});
+});
+
+// Pale margin decorations (js/side-art.js): choose the kind by page and load them on desktop screens only
+(function () {
+	const base = document.currentScript.src;
+	const parts = window.location.pathname.split('/').filter(Boolean).slice(-2).map((part) => part.replace(/\.html$/, ''));
+	const page = parts[parts.length - 1];
+	const folder = parts.length > 1 ? parts[0] : '';
+	const pages = { portfolio: 'hexearth', lego: 'spin', about: 'tin', resume: 'journey' };
+	const openToWork = document.getElementById('section-opentowork');
+	// Every other page (home, Connect, 404, web/) gets the hexagon dots
+	const kind = { maps: 'coast', lego: 'studs' }[folder] || (folder !== 'web' && pages[page]) || 'dots';
+	const desktop = window.matchMedia('(min-width: 992px)');
+
+	function load() {
+		if (!desktop.matches) {
+			return;
+		}
+		desktop.removeEventListener('change', load);
+		const script = document.createElement('script');
+		script.src = new URL('side-art.js', base).href;
+		script.dataset.kind = kind;
+		// Quieter and closer to the edge next to a single map
+		if (folder === 'maps') {
+			script.dataset.opacity = '0.6';
+			script.dataset.share = '0.55';
+		} else if (folder === 'lego') {
+			script.dataset.opacity = '0.65';
+			script.dataset.share = '0.6';
+		}
+		if (openToWork) {
+			script.dataset.within = '#section-opentowork';
+			script.dataset.opacity = '0.55';
+		}
+		document.body.appendChild(script);
+	}
+
+	desktop.addEventListener('change', load);
+	load();
+})();

@@ -5,7 +5,7 @@
 <head>
 	<meta charset="utf-8" />
 	<meta content="width=device-width, initial-scale=1, shrink-to-fit=yes" name="viewport" />
-	<meta content="CARTOGUOPHY - Web Portfolio of Atlas Guo" name="description" />
+	<meta content="CartoGuophy - Web Portfolio of Atlas Guo" name="description" />
 	<meta content="Atlas (Chenxiao) Guo" name="author" />
 	<meta content="https://cartoguophy.com/assets/cartoguophy_og.jpg" property="og:image" />
 	<meta content="1200" property="og:image:width" />
@@ -43,7 +43,7 @@
 
 <body id="page-top">
 	<!-- Navigation -->
-	<nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+	<nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-center nav-lighter" id="mainNav">
 		<div class="container">
 			<a class="navbar-brand js-scroll-trigger" href="index.html"><img src="assets/logo_cartoguophy_white.webp" alt="CartoGuophy" width="189" height="54" style="margin: -8px 0" /></a>
 			<button aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation"
@@ -52,21 +52,20 @@
 				<i class="fas fa-bars"></i>
 			</button>
 			<div class="collapse navbar-collapse" id="navbarResponsive">
-				<ul class="navbar-nav text-uppercase ml-auto">
-					<li class="nav-item">
-						<a class="nav-link js-scroll-trigger" href="resume.html">Resume</a>
-					</li>
+				<ul class="navbar-nav text-uppercase">
 					<li class="nav-item">
 						<a class="nav-link js-scroll-trigger" href="#page-top">Portfolio</a>
 					</li>
 					<li class="nav-item">
 						<a class="nav-link js-scroll-trigger" href="lego.html">LEGO</a>
 					</li>
+				</ul>
+				<ul class="navbar-nav text-uppercase">
 					<li class="nav-item">
-						<a class="nav-link js-scroll-trigger" href="vision.html">Vision</a>
+						<a class="nav-link js-scroll-trigger" href="resume.html">Resume</a>
 					</li>
 					<li class="nav-item">
-						<a class="nav-link js-scroll-trigger" href="connect.html">Connect</a>
+						<a class="nav-link js-scroll-trigger" href="about.html">About</a>
 					</li>
 				</ul>
 			</div>
@@ -76,7 +75,8 @@
 	<header class="masthead">
 	</header>
 	<!-- Portfolio -->
-	<section class="bg-light" id="portfolio">
+	<!-- Fades to white at the bottom, so that the grey feedback section stands out as on the other pages -->
+	<section class="bg-light" id="portfolio" style="background-image: linear-gradient(to top, #fff, rgba(255, 255, 255, 0) 280px);">
 		<div class="container">
 			<div class="row">
 				<div class="col-lg-12 text-center">
@@ -845,12 +845,13 @@
 					</div>
 				</div>
 				<div class="col-lg-12 text-center portfolio-item lego-note-row tag_lego" data-search="lego lego maps">
-					<p class="text-muted lego-note-small" id="lego-note" style="margin-bottom: 20px;"><i><img
+					<p class="text-muted lego-note-small" id="lego-note" style="margin-top: 22px; margin-bottom: 6px;"><i><img
 								src="assets/brick_icon.svg" alt="Brick icon"
 								style="font-size: 10px; height: 20px; vertical-align: middle; margin-right: 5px; margin-bottom:3px" />Interested
 							in seeing more LEGO maps? Check out this <a href="lego.html" target="_blank"
 								style="color: inherit; text-decoration: underline;">LEGO-dedicated
 								page</a>.</i></p>
+					<p class="text-muted" style="font-size: 0.8em; margin-bottom: 20px;">LEGO&reg; is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site.</p>
 				</div>
 
 				<div class="col-lg-12 text-center portfolio-item portfolio-category">
@@ -1876,13 +1877,40 @@
 				<div class="col-lg-12 text-center">
 					<p class="text-muted"><br>As an "Atlas", I keep enriching myself.
 					</p>
-					<p class="text-muted" style="font-size: 0.8em"><br>
-						LEGO&reg; is a trademark of the LEGO Group of companies which does not sponsor, authorize or endorse this site.
-					</p>
 				</div>
 			</div>
 		</div>
 	</section>
+
+	<div class="image-container bg-light text-center feedback-section" style="padding: 50px">
+		<h4>Feedback Appreciated!</h4>
+		<div class="text-muted">
+			<i>Your comments will be sent to my mailbox privately — even little typo-spotting makes a big difference.</i>
+		</div>
+		<br>
+
+		<form action="https://formspree.io/f/mgeggzyk" method="POST">
+			<div class="form-group">
+				<div class="form-row">
+					<div class="col">
+						<input type="name" name="name" class="form-control" placeholder="Name" required />
+					</div>
+					<div class="col">
+						<input type="email" name="email" class="form-control" placeholder="Email" required />
+					</div>
+				</div>
+			</div>
+			<div class="form-group">
+				<textarea placeholder="Message" class="form-control" name="message" rows="4" required
+					onfocus="document.querySelector('input[name=fileName]').value = window.location.href.split('/').pop();"></textarea>
+			</div>
+			<div class="form-group">
+				<input style="display: none" type="fileName" name="fileName" class="form-control" />
+			</div>
+			<button type="submit" class="btn btn-xl btn-dark btn-block">SEND</button>
+		</form>
+	</div>
+
 	<!-- Footer -->
 	<footer class="footer">
 		<div class="container">

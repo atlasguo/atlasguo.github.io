@@ -7,7 +7,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1,
       shrink-to-fit=yes">
-  <meta name="description" content="CARTOGUOPHY - Web Portfolio of
+  <meta name="description" content="CartoGuophy - Web Portfolio of
       Atlas Guo">
   <meta name="author" content="Atlas (Chenxiao) Guo">
   <meta property="og:image" content="https://cartoguophy.com/assets/cartoguophy_og.jpg">
@@ -43,18 +43,19 @@
 
 <body id="page-top">
   <!-- Navigation -->
-  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top nav-center nav-lighter" id="mainNav">
     <div class="container"> <a class="navbar-brand js-scroll-trigger" href="index.html"><img src="assets/logo_cartoguophy_white.webp" alt="CartoGuophy" width="189" height="54" style="margin: -8px 0" /></a>
       <button class="navbar-toggler navbar-toggler-right" type="button" data-toggle="collapse"
         data-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false"
         aria-label="Toggle navigation"> <i class="fas fa-bars"></i> </button>
       <div class="collapse navbar-collapse" id="navbarResponsive">
-        <ul class="navbar-nav text-uppercase ml-auto">
-          <li class="nav-item"> <a class="nav-link js-scroll-trigger" href="#page-top">Resume</a> </li>
+        <ul class="navbar-nav text-uppercase">
           <li class="nav-item"> <a class="nav-link js-scroll-trigger" href="portfolio.html">Portfolio</a> </li>
           <li class="nav-item"> <a class="nav-link js-scroll-trigger" href="lego.html">LEGO</a> </li>
-          <li class="nav-item"> <a class="nav-link js-scroll-trigger" href="vision.html">Vision</a> </li>
-          <li class="nav-item"> <a class="nav-link js-scroll-trigger" href="connect.html">Connect</a> </li>
+        </ul>
+        <ul class="navbar-nav text-uppercase">
+          <li class="nav-item"> <a class="nav-link js-scroll-trigger" href="#page-top">Resume</a> </li>
+          <li class="nav-item"> <a class="nav-link js-scroll-trigger" href="about.html">About</a> </li>
         </ul>
       </div>
     </div>
@@ -69,17 +70,14 @@
           <h2 class="section-heading text-uppercase">Resume</h2>
           <h3 class="section-subheading text-muted">I am Atlas, a Map
             Evangelist.</h3>
-          <div class="text-center skills"> <a href="#section-summary">Summary</a> &bull; <a
-              href="#section-experience">Experience</a> &bull; <a href="#section-awards">Awards &amp; Recognition</a>
-            &bull; <a href="#section-impact">Broader Impact</a> &bull; <a href="#section-skill">Skills</a>
-            &bull; <a href="#section-research">Selected Research</a> </div>
+          <div class="section-links"> <a href="#section-experience">Experience</a> <span>&bull;</span>
+            <a href="#section-awards">Awards</a> <span>&bull;</span> <a href="#section-impact">Impact</a>
+            <span>&bull;</span> <a href="#section-skill">Skills</a> <span>&bull;</span>
+            <a href="#section-research">Research</a> </div>
           <div style="position:relative; display:inline-block; margin-top:20px; width:640px; max-width:100%">
             <img src="assets/profile_science_hall.jpg" class="round-corner" style="width:100%; display:block"
               alt="Atlas Guo in doctoral regalia in front of Science Hall at UW-Madison">
-            <a class="btn btn-primary btn-xl entrance-cta" href="index.html#section-opentowork"
-              style="position:absolute; left:50%; bottom:22px; transform:translateX(-50%); min-width:0; padding:0.25em 1.2em; line-height:1.3; font-size:clamp(14px, 1.8vw, 17px); white-space:nowrap">
-              Open To Work
-            </a>
+            <a class="opentowork-link opentowork-on-photo" href="index.html#section-opentowork"><b>OPEN TO WORK</b></a>
           </div> <br>
           <br>
           <div class="team-member" id="section-summary">
@@ -94,7 +92,7 @@
                 (CartLab)</a>. </p>
             <!-- only display in md -->
             <div class="d-none d-md-block"> <a href="https://scdm.geography.wisc.edu/" target="_blank"> <img
-                  style="margin:-8px" src="assets/logo_scdm.png" alt="logo of scdm lab"></a>
+                  style="margin:-8px 12px; width:180px; object-fit:contain; position:relative; left:-20px" src="assets/logo_scdm_lab.png" alt="logo of scdm lab"></a>
               <a href="https://geography.wisc.edu/staff/atlas-guo/" target="_blank"> <img style="margin:-8px"
                   src="assets/sci_hall.png" alt="science hall"></a> <a href="https://geography.wisc.edu/cartography/"
                 target="_blank"> <img style="margin:-8px" src="assets/logo_uwcartlab.png" alt="logo of uw cart
@@ -136,8 +134,8 @@
           <p class="text-muted">Internship | Research |<span class="line-break"></span> Teaching | Education </p>
           <br>
           <ul class="timeline">
-            <li>
-              <div class="timeline-image"> <img class="rounded-circle img-fluid"
+            <li class="timeline-inverted">
+              <div class="timeline-image hide-on-phone"> <img class="rounded-circle img-fluid"
                   src="assets/uw_geog_club.png" alt="UW Geog Club
                     image"> </div>
               <div class="timeline-panel">
@@ -156,7 +154,7 @@
                       Mining Lab</a><br>
                     and <a href="https://geography.wisc.edu/cartography/" target="_blank">UW Cartography Lab
                       (CartLab)</a><br>
-                    — Lectureship: <a target="_blank" href="web/370.html">Geog 370 (Cartography)</a> <br>
+                    — Lectureship: Geog 170 (Our Digital Globe), <a target="_blank" href="web/370.html">Geog 370 (Cartography)</a> <br>
                     — TA <a href="https://geography.wisc.edu/geography-courses/" target="_blank">Courses</a>:
                     Cartography,
                     Graphic Design in Cartography, Interactive
@@ -169,8 +167,18 @@
                 </div>
               </div>
             </li>
-            <li>
-              <div class="timeline-image"> <img class="rounded-circle img-fluid"
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <li class="timeline">
+              <div class="timeline-image hide-on-phone"> <img class="rounded-circle img-fluid"
                   src="assets/logo_apple_maps.png" alt="Logo Apple
                     Maps image"> </div>
               <div class="timeline-panel">
@@ -190,8 +198,12 @@
                 </div>
               </div>
             </li>
-            <li>
-              <div class="timeline-image"> <img class="rounded-circle img-fluid"
+            <br>
+            <br>
+            <br>
+            <br>
+            <li class="timeline-inverted">
+              <div class="timeline-image hide-on-phone"> <img class="rounded-circle img-fluid"
                   src="assets/logo_undp.jpg" alt="Logo Undp image"> </div>
               <div class="timeline-panel">
                 <div class="timeline-heading">
@@ -211,8 +223,11 @@
                 </div>
               </div>
             </li>
-            <li>
-              <div class="timeline-image"> <img class="rounded-circle img-fluid"
+            <br>
+            <br>
+            <br>
+            <li class="timeline">
+              <div class="timeline-image hide-on-phone"> <img class="rounded-circle img-fluid"
                   src="assets/logo_ilsr.jpg" alt="Logo Ilsr image"> </div>
               <div class="timeline-panel">
                 <div class="timeline-heading">
@@ -231,8 +246,11 @@
                 </div>
               </div>
             </li>
-            <li>
-              <div class="timeline-image"> <img class="rounded-circle img-fluid"
+            <br>
+            <br>
+            <br>
+            <li class="timeline-inverted">
+              <div class="timeline-image hide-on-phone"> <img class="rounded-circle img-fluid"
                   src="assets/logo_gispp.jpg" alt="Logo Gispp image">
               </div>
               <div class="timeline-panel">
@@ -253,8 +271,12 @@
                 </div>
               </div>
             </li>
-            <li>
-              <div class="timeline-image"> <img class="rounded-circle img-fluid"
+            <br>
+            <br>
+            <br>
+            <br>
+            <li class="timeline">
+              <div class="timeline-image hide-on-phone"> <img class="rounded-circle img-fluid"
                   src="assets/logo_cviog.jpg" alt="Logo Cviog image">
               </div>
               <div class="timeline-panel">
@@ -277,8 +299,13 @@
                 </div>
               </div>
             </li>
-            <li>
-              <div class="timeline-image"> <img class="rounded-circle img-fluid"
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <li class="timeline-inverted">
+              <div class="timeline-image hide-on-phone"> <img class="rounded-circle img-fluid"
                   src="assets/logo_uga_geog.jpg" alt="Logo UGA Geog
                     image"> </div>
               <div class="timeline-panel">
@@ -305,16 +332,22 @@
                 </div>
               </div>
             </li>
-            <li>
-              <div class="timeline-image"> <img class="rounded-circle img-fluid"
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <br>
+            <li class="timeline">
+              <div class="timeline-image hide-on-phone"> <img class="rounded-circle img-fluid"
                   src="assets/logo_cigna.jpg" alt="Logo Cigna image">
               </div>
               <div class="timeline-panel">
                 <div class="timeline-heading">
-                  <h4>SYSU Center of Integrated Geographic Information
-                    Analysis</h4>
+                  <h4>SYSU Center of Integrated <br><span style="white-space:nowrap">Geographic Information Analysis</span></h4>
                   <h4 class="subheading">Jan 2014 - Jun 2015<br>
-                    (Guangzhou, China)</h4>
+                    (Guangzhou)</h4>
                 </div>
                 <div class="timeline-body">
                   <p class="text-muted"> — Undergraduate Research
@@ -327,14 +360,38 @@
                 </div>
               </div>
             </li>
-            <li>
-              <div class="timeline-image"> <img class="rounded-circle img-fluid"
+            <br>
+            <br>
+            <br>
+            <br>
+            <li class="timeline-inverted">
+              <div class="timeline-image hide-on-phone"> <img class="rounded-circle img-fluid"
+                  src="assets/logo_pccu.png" alt="Logo of Chinese Culture University"> </div>
+              <div class="timeline-panel">
+                <div class="timeline-heading">
+                  <h4>Chinese Culture University</h4>
+                  <h4 class="subheading">Summer 2013<br>
+                    (Taipei)</h4>
+                </div>
+                <div class="timeline-body">
+                  <p class="text-muted"> — Summer Exchange Program<br>
+                    — Courses: Lecture Series of Chinese Culture; Preservation of Cultural Relics in National Palace
+                    Museum </p>
+                </div>
+              </div>
+            </li>
+            <br>
+            <br>
+            <br>
+            <br>
+            <li class="timeline" style="padding-bottom:200px">
+              <div class="timeline-image hide-on-phone"> <img class="rounded-circle img-fluid"
                   src="assets/logo_sysu.jpg" alt="Logo Sysu image"> </div>
               <div class="timeline-panel">
                 <div class="timeline-heading">
                   <h4>Sun Yat-sen University</h4>
                   <h4 class="subheading">Sep 2011 - Jun 2015<br>
-                    (Guangzhou, China)</h4>
+                    (Guangzhou &amp; Zhuhai)</h4>
                 </div>
                 <div class="timeline-body">
                   <p class="text-muted"> — B.S. in Geographic
@@ -346,9 +403,27 @@
                     — Excellent Graduate Award (2015)<br>
                     — Advisor: <a href="https://homepages.uc.edu/~liuln/" target="_blank"> Lin Liu</a><br>
                     — GPA: 3.8/4.0 </p>
+                  <p><br>
+                    <br>
+                  </p>
                 </div>
               </div>
+              <br>
+              <br>
+              <br>
+              <br>
+              <br>
+              <br>
+              <br>
+              <br>
             </li>
+            <!-- only display in md -->
+            <div class="d-none d-md-block d-lg-none">
+              <p><br>
+                <br>
+                <br>
+              </p>
+            </div>
           </ul>
           <h4 class="subsection" style="visibility:hidden">(Hidden)</h4>
           <h4 class="subsection" id="section-awards">AWARDS &amp; RECOGNITION</h4>
@@ -455,6 +530,34 @@
       </div>
     </div>
   </section>
+
+  <div class="image-container bg-light text-center feedback-section" style="padding: 50px">
+    <h4>MESSAGE ME</h4>
+    <div class="text-muted"><i>Job opportunities, collaborations, or feedback on my maps are all welcome!</i></div>
+    <br>
+
+    <form action="https://formspree.io/f/mgeggzyk" method="POST">
+      <div class="form-group">
+        <div class="form-row">
+          <div class="col">
+            <input type="name" name="name" class="form-control" placeholder="Name" required />
+          </div>
+          <div class="col">
+            <input type="email" name="email" class="form-control" placeholder="Email" required />
+          </div>
+        </div>
+      </div>
+      <div class="form-group">
+        <textarea placeholder="Message" class="form-control" name="message" rows="4" required
+          onfocus="document.querySelector('input[name=fileName]').value = window.location.href.split('/').pop();"></textarea>
+      </div>
+      <div class="form-group">
+        <input style="display: none" type="fileName" name="fileName" class="form-control" />
+      </div>
+      <button type="submit" class="btn btn-xl btn-dark btn-block">SEND</button>
+    </form>
+  </div>
+
   <!-- Footer -->
   <footer class="footer">
     <div class="container">
@@ -463,35 +566,29 @@
         <div class="col-md-8">
           <ul class="list-inline social-buttons">
             <li class="list-inline-item"> <a href="mailto:cartoguophy@gmail.com" target="_blank"> <i
-                  class="fa fa-envelope"></i> </a> <br>
+                  class="fa fa-envelope"></i> </a>
             </li>
             <li class="list-inline-item"> <a href="https://www.linkedin.com/in/atlasguo" target="_blank"> <i
                   class="fab fa-linkedin-in"></i> </a>
-              <br>
             </li>
             <li class="list-inline-item"> <a href="https://x.com/cartoguophy" target="_blank"> <i
-                  class="fab fa-x-twitter"></i> </a> <br>
+                  class="fab fa-x-twitter"></i> </a>
             </li>
             <li class="list-inline-item"> <a href="https://bsky.app/profile/cartoguophy.bsky.social" target="_blank"> <i
                   class="fab fa-bluesky"></i> </a>
-              <br>
             </li>
             <span class="line-break"></span>
             <li class="list-inline-item"> <a href="https://www.instagram.com/cartoguophy/" target="_blank"> <i
                   class="fab fa-instagram"></i> </a>
-              <br>
             </li>
             <li class="list-inline-item"> <a href="https://www.facebook.com/guo.atlas" target="_blank"> <i
                   class="fab fa-facebook-f"></i> </a>
-              <br>
             </li>
             <li class="list-inline-item"> <a href="https://www.youtube.com/channel/UCXy9x6kvG_qn66JcPJfCSFA"
                 target="_blank"> <i class="fab fa-youtube"></i> </a>
-              <br>
             </li>
             <li class="list-inline-item"> <a href="https://space.bilibili.com/1404682551" target="_blank"> <i
                   class="fab fa-bilibili"></i> </a>
-              <br>
             </li>
             <p></p>
           </ul>
