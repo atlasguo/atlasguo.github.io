@@ -6,11 +6,10 @@ URL: https://cartoguophy.com/
 
 ## Content
 
-- Resume: background, experience, and achievements
 - Portfolio: main cartographic projects
 - LEGO: LEGO-style mapping projects
-- Vision: cartographic perspective and long-term goals
-- Connect: contact and social media information
+- Resume: background, experience, and achievements
+- About: personal journey, hobbies, social media, and contact form
 
 ## Copyright
 
